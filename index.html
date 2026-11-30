@@ -4186,6 +4186,7 @@ nav button.ativo::after {
 
  
 
+ 
 
 /* ==================================================
 
@@ -4357,8 +4358,11 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
 .controle-som, #voltarTopo {color:#000 !important; background:rgba(247,245,239,.94) !important; border:1px solid #9b9b9b;}
 
+ 
 
+ 
 
+ 
 
 /* AJUSTES SOLICITADOS — 30/11/2026 */
 
@@ -4430,7 +4434,9 @@ footer.rodape .rodape-creditos a:hover {color:#a6b7ef !important;}
 
 }
 
+ 
 
+ 
 
 /* Rodapé original com nota institucional; sem caixa duplicada na abertura. */
 
@@ -4462,7 +4468,9 @@ footer.rodape .rodape-nota-institucional {
 
 }
 
+ 
 
+ 
 
 /* RODAPÉ FINAL: fundo off-white do site, ilustração azul preservada, textos pretos. */
 
@@ -4522,7 +4530,9 @@ footer.rodape .rodape-barquinho img {
 
 }
 
+ 
 
+ 
 
 /* PADRONIZAÇÃO EDITORIAL — títulos menores, caixa alta e negrito */
 
@@ -4716,6 +4726,213 @@ footer.rodape .rodape-subtitulo {
 
 }
 
+ 
+
+ 
+
+/* =============================================================
+
+   IDENTIDADES VISUAIS POR REPORTAGEM — NOVEMBRO DE 2026
+
+   Abertura e À Margem: off-white / preto
+
+   Núcleo Biruta: azul-claro / cinza-chumbo
+
+   Coletivo Abdias: rosé / vinho
+
+   Caatingayro: amarelo-manteiga / marrom
+
+   Todas as reportagens utilizam Arial (inclusive mobile).
+
+============================================================= */
+
+#inicio, #a-margem, #linha-do-tempo { background: #F7F5EF; color: #000; }
+
+#nucleo-biruta { background: #C7D2E4; color: #2C3036; }
+
+#coletivo-abdias { background: #B54D4D; color: #3D1616; }
+
+#caatingayro { background: #F5DC8E; color: #3B281E; }
+
+ 
+
+/* Fonte consistente, incluindo títulos e citações já formatados. */
+
+#inicio :is(h1,h2,h3,h4,p,blockquote,small,figcaption),
+
+#a-margem :is(h1,h2,h3,h4,p,blockquote,small,figcaption),
+
+#linha-do-tempo :is(h1,h2,h3,h4,p,blockquote,small,figcaption,span),
+
+#nucleo-biruta :is(h1,h2,h3,h4,p,blockquote,small,figcaption),
+
+#coletivo-abdias :is(h1,h2,h3,h4,p,blockquote,small,figcaption),
+
+#caatingayro :is(h1,h2,h3,h4,p,blockquote,small,figcaption) {
+
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#inicio :is(.corpo-reportagem p,.paragrafo-final),
+
+#a-margem .texto-margem p,
+
+#nucleo-biruta .biruta-artigo p,
+
+#coletivo-abdias .abdias-artigo p,
+
+#caatingayro .caatingayro-artigo p {
+
+  font-size: clamp(17px,1.6vw,20px);
+
+  letter-spacing: normal;
+
+  line-height: 1.6;
+
+}
+
+#a-margem .texto-margem p {color:#000;}
+
+#nucleo-biruta .biruta-artigo p {color:#2C3036;}
+
+#coletivo-abdias .abdias-artigo p {color:#3D1616;}
+
+#caatingayro .caatingayro-artigo p {color:#3B281E;}
+
+#nucleo-biruta :is(.biruta-cabecalho,.biruta-cabecalho h1,.biruta-cabecalho h2,.biruta-video h3,.biruta-galeria h3,.biruta-artigo blockquote) {color:#2C3036;}
+
+#coletivo-abdias :is(.abdias-cabecalho,.abdias-cabecalho h1,.abdias-cabecalho h2,.abdias-galeria h2,.abdias-artigo blockquote) {color:#3D1616;}
+
+#caatingayro :is(.caatingayro-cabecalho,.caatingayro-cabecalho h1,.caatingayro-cabecalho h2,.caatingayro-galeria h2,.caatingayro-artigo blockquote) {color:#3B281E;}
+
+#nucleo-biruta .biruta-artigo p::first-letter,
+
+#coletivo-abdias .abdias-artigo p::first-letter,
+
+#caatingayro .caatingayro-artigo p::first-letter {font-family:Arial,Helvetica,sans-serif;}
+
+#nucleo-biruta .biruta-artigo p.primeiro-paragrafo::first-letter {color:#2C3036;}
+
+#coletivo-abdias .abdias-artigo p.primeiro-paragrafo::first-letter {color:#3D1616;}
+
+#caatingayro .caatingayro-artigo p.primeiro-paragrafo::first-letter {color:#3B281E;}
+
+#nucleo-biruta .biruta-artigo blockquote,
+
+#coletivo-abdias .abdias-artigo blockquote,
+
+#caatingayro .caatingayro-artigo blockquote {border-left-color:currentColor;}
+
+ 
+
+/* Capa: preservar altura da composição e mostrar a imagem sem corte. */
+
+#nucleo-biruta .biruta-capa img,
+
+#caatingayro .caatingayro-capa img {object-fit:contain;max-height:none;height:auto;}
+
+ 
+
+/* Créditos de fotografia e vídeo, dentro da seção correspondente. */
+
+#a-margem .texto-margem figcaption {color:#323232;}
+
+#a-margem .video-fonte {
+
+  margin: 12px 0 0;
+
+  color: #242424;
+
+  font: 13px/1.5 Arial,Helvetica,sans-serif;
+
+}
+
+#nucleo-biruta .biruta-galeria-credito {
+
+  text-align:center;
+
+  padding: 16px 20px 0;
+
+  color:#2C3036;
+
+  font: 13px/1.5 Arial,Helvetica,sans-serif;
+
+}
+
+ 
+
+/* Garantir que fotografias da II Mostra sejam exibidas completas. */
+
+#coletivo-abdias .abdias-galeria {background:transparent;clear:both;margin-top:60px;}
+
+#coletivo-abdias .abdias-galeria-item img {
+
+  object-fit:contain !important;
+
+  object-position:center;
+
+  max-width:100%;
+
+  background:transparent;
+
+}
+
+#coletivo-abdias .abdias-galeria-item {background:transparent;}
+
+#coletivo-abdias .abdias-galeria figcaption {color:#3D1616;}
+
+ 
+
+/* A faixa de barquinhos é sempre PNG transparente, sem blocos escuros. */
+
+#nucleo-biruta .margem-separador, #nucleo-biruta .barquinhos-final,
+
+#coletivo-abdias .margem-separador, #coletivo-abdias .barquinhos-final,
+
+#caatingayro .margem-separador, #caatingayro .barquinhos-final {
+
+  background-color:transparent !important;
+
+}
+
+ 
+
+/* Linha do tempo: apenas a cor de fundo e o texto mudam; rios azuis preservados. */
+
+#linha-do-tempo .tempo-subtitulo, #linha-do-tempo .tempo-titulo {color:#000;}
+
+#linha-do-tempo .tempo-evento, #linha-do-tempo .tempo-evento :is(h3,p) {color:#000;}
+
+#linha-do-tempo .tempo-evento :is(.tempo-categoria,.tempo-botao,.tempo-ano) {color:#405785;}
+
+#linha-do-tempo .tempo-fontes :is(h3,h4,p) {color:#000;}
+
+#linha-do-tempo .tempo-fonte-quadro {background:rgba(255,255,255,.65);border-color:#b8c5d6;}
+
+#linha-do-tempo .tempo-fonte-quadro a {color:#294b78;}
+
+#linha-do-tempo .tempo-cartao {background:rgba(255,255,255,.91);border-color:#b9c5d8;}
+
+#linha-do-tempo .tempo-cartao :is(.tempo-evento-titulo,.tempo-evento-resumo,.tempo-detalhe p) {color:#000;}
+
+#linha-do-tempo .tempo-detalhe {border-top-color:#b3c3d8;}
+
+/* Fundo rosé mantido, com painéis suaves para leitura confortável do vinho. */
+
+#coletivo-abdias .abdias-cabecalho,
+
+#coletivo-abdias .abdias-artigo {background:rgba(255,245,243,.78);border-radius:16px;}
+
+#coletivo-abdias .abdias-cabecalho {padding:30px 26px 36px;margin-top:16px;margin-bottom:22px;}
+
+#coletivo-abdias .abdias-artigo {padding:28px;box-sizing:border-box;}
+
+#coletivo-abdias .abdias-artigo .abdias-separador {background-color:transparent;}
+
+#coletivo-abdias .abdias-galeria h2 {background:rgba(255,245,243,.82);display:table;margin:0 auto 24px;padding:12px 24px;border-radius:12px;}
+
+ 
 
 </style>
 
@@ -4977,6 +5194,7 @@ footer.rodape .rodape-subtitulo {
 
   </div>
 
+ 
 
   <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
@@ -5138,7 +5356,7 @@ footer.rodape .rodape-subtitulo {
 
       <figcaption>
 
-        Dom José Rodrigues.
+        Dom José Rodrigues / Foto: Acervo Dom José Rodrigues.
 
       </figcaption>
 
@@ -5190,7 +5408,7 @@ footer.rodape .rodape-subtitulo {
 
       <figcaption>
 
-        Antônio Carlos Coêlho de Assis, conhecido como Coelhão.
+        Coelhão / Foto: Instagram de Coelhão.
 
       </figcaption>
 
@@ -5238,7 +5456,7 @@ footer.rodape .rodape-subtitulo {
 
       <figcaption>
 
-        Grupo Êxodos.
+        Grupo Êxodos / Foto: Acervo de Coelhão.
 
       </figcaption>
 
@@ -5306,7 +5524,7 @@ footer.rodape .rodape-subtitulo {
 
       <figcaption>
 
-        Thom Galiano.
+        Thom Galeano / Foto: Acervo pessoal (imagem disponibilizada pelo próprio Thom Galeano).
 
       </figcaption>
 
@@ -5534,7 +5752,9 @@ footer.rodape .rodape-subtitulo {
 
  
 
-    </figure>
+    <figcaption class="video-fonte">Vídeo da mobilização de novembro / Fonte: Instagram/@coletivo4ms.</figcaption>
+
+</figure>
 
  
 
@@ -5604,7 +5824,9 @@ footer.rodape .rodape-subtitulo {
 
  
 
-    </figure>
+    <figcaption class="video-fonte">Vídeo com a fala dos manifestantes / Fonte: Instagram/@coletivo4ms.</figcaption>
+
+</figure>
 
  
 
@@ -5760,11 +5982,7 @@ footer.rodape .rodape-subtitulo {
 
 <h2 class="tempo-subtitulo">
 
-      Uma linha do tempo histórica e comparativa das políticas públicas,
-
-      fundos estaduais, leis municipais e recursos federais aplicados
-
-      em Petrolina (PE) e Juazeiro (BA).
+      Fomento cultural nas margens do Velho Chico: uma linha do tempo dos editais, programas e mecanismos de fomento à cultura em Petrolina (PE) e Juazeiro (BA).
 
     </h2>
 
@@ -6114,7 +6332,7 @@ footer.rodape .rodape-subtitulo {
 
 <section class="pagina" id="nucleo-biruta">
 
-<figure class="biruta-capa revelar"><img src="./imagens/CAPABIRUTA.PNG.png" alt="Núcleo Biruta de Teatro: integrantes em atividade coletiva"></figure>
+<figure class="biruta-capa revelar"><img src="https://drive.google.com/thumbnail?id=1p1JgayN0sD1JnHkGgOVTK8QZSc_1q3m8&amp;sz=w2000" onerror="this.onerror=null;this.src='./imagens/CAPABIRUTA.PNG.png'" data-drive-original="https://drive.google.com/file/d/1p1JgayN0sD1JnHkGgOVTK8QZSc_1q3m8/view" alt="Núcleo Biruta de Teatro: integrantes em atividade coletiva"></figure>
 
 <div class="biruta-cabecalho revelar"><h1>NÚCLEO BIRUTA DE TEATRO:</h1><h2>Os caminhos de Fernando de Souza na arte</h2></div>
 
@@ -6134,7 +6352,7 @@ footer.rodape .rodape-subtitulo {
 
 <p class="revelar">No Cineteatro Massangano, Fernando encontrou uma prática teatral que dialogava com sua experiência artística. A corporeidade é uma dimensão importante do trabalho desenvolvido pela Cia Biruta e por seu núcleo formativo. Em <a class="livro-link" href="https://loja.editoracrv.com.br/produtos/corpo-em-redemoinho-performances-decoloniais-no-semiarido-pela-poetica-da-cia-biruta-de-teatro-weqx7/?srsltid=AYCX9vIkFejwbWn1GYjlefFhvHeHNbK9q2V-XeClLZuY7Qd0nHe3sYOA" target="_blank" rel="noopener noreferrer">Corpo em Redemoinho: Performances decoloniais no semiárido pela poética da Cia Biruta de Teatro</a>, a cofundadora da cia e oficineira do NBT Cristiane Crispim, discute aspectos dessa investigação, na qual o corpo ocupa lugar central na construção da cena. Nas oficinas, essa pesquisa aparece em exercícios, jogos e experimentações que exploram movimentos, gestos e possibilidades expressivas.</p>
 
-<p class="revelar">Para Fernando, há um encontro entre essas duas experiências. A Visual Vernacular, que já fazia parte de sua trajetória, encontra no teatro novas possibilidades de criação. Ao mesmo tempo, sua presença amplia as referências dos demais participantes. A troca acontece nos dois sentidos: enquanto aprende com os colegas, Fernando compartilha suas vivências e apresenta outras maneiras de perceber o corpo, construir sentidos e contar histórias.</p>
+<p class="revelar">Fernando fala sobre o encontro dessas duas experiências. A Visual Vernacular, que já fazia parte de sua trajetória, encontra no teatro novas possibilidades de criação. Ao mesmo tempo, sua presença amplia as referências dos demais participantes. A troca acontece nos dois sentidos: enquanto aprende com os colegas, Fernando compartilha suas vivências e apresenta outras maneiras de perceber o corpo, construir sentidos e contar histórias.</p>
 
 <p class="revelar">A experiência também é atravessada pela acessibilidade. Fernando relata sentir-se acolhido no Núcleo Biruta e destaca a presença de uma intérprete de Libras como fundamental para sua participação nas atividades. Segundo ele, o núcleo é o único espaço de formação teatral de Petrolina que oferece esse recurso. A interpretação permite acompanhar as orientações, participar das conversas e integrar os processos coletivos, criando condições para que sua experiência não fique restrita à observação.</p>
 
@@ -6189,6 +6407,8 @@ footer.rodape .rodape-subtitulo {
 </div>
 
 </div>
+
+<p class="biruta-galeria-credito">Fotos: Fernando Pereira e André Amorim / Acervo pessoal da Biruta.</p>
 
 </section>
 
@@ -6278,6 +6498,46 @@ footer.rodape .rodape-subtitulo {
 
   </article>
 
+  
+
+  <article class="abdias-artigo">
+
+    <div class="abdias-separador revelar" role="img" aria-label="Faixa de barquinhos"></div>
+
+    <p class="revelar">A descentralização, porém, resolve um problema e cria outro. Para Odilon, conquistar plateia fora dos circuitos culturais conhecidos continua difícil. As atividades de formação costumam mobilizar moradores do entorno, que vão assistir a familiares, vizinhos e participantes das oficinas. Os espetáculos com discussão política enfrentam outro obstáculo: nem sempre encontram público disposto a acompanhar propostas que pedem uma relação mais lenta e reflexiva com a cena.</p>
+
+    <p class="revelar">O desafio, nas palavras dele, é construir dramaturgias críticas sem perder o diálogo com a realidade de quem assiste. Não se trata de abandonar a política para ganhar público, e sim de achar formas de aproximar o que o grupo discute do cotidiano das pessoas.</p>
+
+    <p class="revelar">É um dilema conhecido de quem faz arte-educação fora do centro. A oficina enche porque cada aluno traz alguém. O espetáculo que mexe com o poder esvazia porque a plateia veio por afeto, não por tema. O Abdias parece saber disso e escolhe, por ora, continuar nos dois lados.</p>
+
+    <div class="abdias-separador revelar" role="img" aria-label="Faixa de barquinhos"></div>
+
+    <p class="revelar">Hoje a coordenação do coletivo está concentrada num núcleo pequeno: Odilon Neto; Carlos Araripe, que mora em Sobradinho (BA); Ana Paula Ribeiro; Hernandes; e Rafael Neres. A distância entre as cidades, os empregos formais, os estudos e os compromissos interferem direto na organização.</p>
+
+    <p class="revelar">A intenção de oferecer oficinas regulares, inclusive em ciclos bienais, nem sempre sai do planejamento. Manter um calendário depende da disponibilidade de cada um e das condições materiais para executar as ações.</p>
+
+    <p class="revelar">Nesse cenário, a política pública de cultura pesa. Segundo Odilon, o Abdias recebeu o reconhecimento de Ponto de Cultura do Ministério da Cultura, certificação que fortalece o grupo institucionalmente e o vincula à Política Nacional de Cultura Viva.</p>
+
+    <p class="revelar">Em 2026, o grupo inscreveu o projeto Núcleo de Teatro Negro: Formação, Pesquisa e Criação no Sertão do São Francisco num edital estadual de fomento às artes da Bahia, na modalidade de cotas raciais. O projeto ficou na lista de suplentes do resultado oficial. A inscrição era uma tentativa de ampliar as condições de formação e pesquisa, e a suplência mostra a distância entre propor e conseguir recurso.</p>
+
+    <p class="revelar">Para coletivos independentes, dinheiro não é só montar espetáculo. Garante ensaio, pagamento de quem trabalha, material, oficinas e circulação. Sem ele, a continuidade depende do trabalho voluntário e da capacidade de articulação dos próprios artistas.</p>
+
+    <div class="abdias-separador revelar" role="img" aria-label="Faixa de barquinhos"></div>
+
+    <p class="revelar">A disputa por representação que atravessa o Abdias tem a ver com a maneira como o Nordeste e o Sertão foram representados ao longo do tempo. Em A Invenção do Nordeste, o historiador Durval Muniz de Albuquerque Júnior analisa como certas imagens foram construídas e repetidas até virarem referência sobre a região: seca, atraso, pobreza, paisagem rural parada.</p>
+
+    <p class="revelar">Essas imagens não dão conta do território. Nas cidades do Vale do São Francisco, o cotidiano também é feito de universidades, deslocamento entre estados, bairros periféricos, relações urbanas e manifestações artísticas que raramente aparecem nas imagens mais difundidas do Sertão.</p>
+
+    <p class="revelar">Ao construir dramaturgias a partir da experiência de pessoas negras e periféricas, o grupo reivindica presença nos palcos e questiona quem tem o direito de representar o território e quais histórias contam como parte de sua identidade.</p>
+
+    <figure class="abdias-figura revelar"><img src="./imagens/Essa perspectiva.png" alt="Coletivo Abdias em ação cultural"></figure>
+
+    <p class="revelar">Essa perspectiva orientou a participação do coletivo no II Circuito de Arte Suburbana, em outubro de 2026. O projeto levou o espetáculo de teatro de bonecos Chico, Maricota e Zé das Marmotas, dirigido por Rafael Neres, a cinco escolas e instituições de ensino infantil de Juazeiro e a uma unidade escolar de Petrolina. A peça trata da falta de água potável e de saneamento básico em comunidades ribeirinhas.</p>
+
+    <p class="revelar">O teatro do Abdias disputa o acesso à cultura e disputa a autoria das narrativas sobre o Vale. Quando corpos negros e periféricos ocupam a cena para contar a própria história, o Sertão deixa de ser paisagem ou cenário de representações feitas de fora. Vira lugar de criação, de memória e de elaboração de futuros.</p>
+
+  </article>
+
   <section aria-label="Galeria da II Mostra Abdias" class="abdias-galeria revelar" tabindex="0">
 
 <h2>Galeria — II Mostra Abdias</h2>
@@ -6332,55 +6592,7 @@ footer.rodape .rodape-subtitulo {
 
 </section>
 
-  <article class="abdias-artigo">
-
-    <div class="abdias-separador revelar" role="img" aria-label="Faixa de barquinhos"></div>
-
-    <p class="revelar">A descentralização, porém, resolve um problema e cria outro. Para Odilon, conquistar plateia fora dos circuitos culturais conhecidos continua difícil. As atividades de formação costumam mobilizar moradores do entorno, que vão assistir a familiares, vizinhos e participantes das oficinas. Os espetáculos com discussão política enfrentam outro obstáculo: nem sempre encontram público disposto a acompanhar propostas que pedem uma relação mais lenta e reflexiva com a cena.</p>
-
-    <p class="revelar">O desafio, nas palavras dele, é construir dramaturgias críticas sem perder o diálogo com a realidade de quem assiste. Não se trata de abandonar a política para ganhar público, e sim de achar formas de aproximar o que o grupo discute do cotidiano das pessoas.</p>
-
-    <p class="revelar">É um dilema conhecido de quem faz arte-educação fora do centro. A oficina enche porque cada aluno traz alguém. O espetáculo que mexe com o poder esvazia porque a plateia veio por afeto, não por tema. O Abdias parece saber disso e escolhe, por ora, continuar nos dois lados.</p>
-
-    <div class="abdias-separador revelar" role="img" aria-label="Faixa de barquinhos"></div>
-
-    <p class="revelar">Hoje a coordenação do coletivo está concentrada num núcleo pequeno: Odilon Neto; Carlos Araripe, que mora em Sobradinho (BA); Ana Paula Ribeiro; Hernandes; e Rafael Neres. A distância entre as cidades, os empregos formais, os estudos e os compromissos interferem direto na organização.</p>
-
-    <p class="revelar">A intenção de oferecer oficinas regulares, inclusive em ciclos bienais, nem sempre sai do planejamento. Manter um calendário depende da disponibilidade de cada um e das condições materiais para executar as ações.</p>
-
-    <p class="revelar">Nesse cenário, a política pública de cultura pesa. Segundo Odilon, o Abdias recebeu o reconhecimento de Ponto de Cultura do Ministério da Cultura, certificação que fortalece o grupo institucionalmente e o vincula à Política Nacional de Cultura Viva.</p>
-
-    <p class="revelar">Em 2026, o grupo inscreveu o projeto Núcleo de Teatro Negro: Formação, Pesquisa e Criação no Sertão do São Francisco num edital estadual de fomento às artes da Bahia, na modalidade de cotas raciais. O projeto ficou na lista de suplentes do resultado oficial. A inscrição era uma tentativa de ampliar as condições de formação e pesquisa, e a suplência mostra a distância entre propor e conseguir recurso.</p>
-
-    <p class="revelar">Para coletivos independentes, dinheiro não é só montar espetáculo. Garante ensaio, pagamento de quem trabalha, material, oficinas e circulação. Sem ele, a continuidade depende do trabalho voluntário e da capacidade de articulação dos próprios artistas.</p>
-
-    <div class="abdias-separador revelar" role="img" aria-label="Faixa de barquinhos"></div>
-
-    <p class="revelar">A disputa por representação que atravessa o Abdias tem a ver com a maneira como o Nordeste e o Sertão foram representados ao longo do tempo. Em A Invenção do Nordeste, o historiador Durval Muniz de Albuquerque Júnior analisa como certas imagens foram construídas e repetidas até virarem referência sobre a região: seca, atraso, pobreza, paisagem rural parada.</p>
-
-    <p class="revelar">Essas imagens não dão conta do território. Nas cidades do Vale do São Francisco, o cotidiano também é feito de universidades, deslocamento entre estados, bairros periféricos, relações urbanas e manifestações artísticas que raramente aparecem nas imagens mais difundidas do Sertão.</p>
-
-    <p class="revelar">Ao construir dramaturgias a partir da experiência de pessoas negras e periféricas, o grupo reivindica presença nos palcos e questiona quem tem o direito de representar o território e quais histórias contam como parte de sua identidade.</p>
-
-    <figure class="abdias-figura revelar"><img src="./imagens/Essa perspectiva.png" alt="Coletivo Abdias em ação cultural"></figure>
-
-    <p class="revelar">Essa perspectiva orientou a participação do coletivo no II Circuito de Arte Suburbana, em outubro de 2026. O projeto levou o espetáculo de teatro de bonecos Chico, Maricota e Zé das Marmotas, dirigido por Rafael Neres, a cinco escolas e instituições de ensino infantil de Juazeiro e a uma unidade escolar de Petrolina. A peça trata da falta de água potável e de saneamento básico em comunidades ribeirinhas.</p>
-
-    <p class="revelar">O teatro do Abdias disputa o acesso à cultura e disputa a autoria das narrativas sobre o Vale. Quando corpos negros e periféricos ocupam a cena para contar a própria história, o Sertão deixa de ser paisagem ou cenário de representações feitas de fora. Vira lugar de criação, de memória e de elaboração de futuros.</p>
-
-  </article>
-
-  <!-- Espaço reservado para a futura entrevista em áudio com Odilon Neto. -->
-
-  <section class="abdias-audio-reserva revelar" aria-label="Entrevista em áudio com Odilon Neto">
-
-    <h3>Entrevista com Odilon Neto</h3>
-
-    <p>O áudio da entrevista será disponibilizado aqui em breve.</p>
-
-  </section>
-
-  <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
+<div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
   <div class="respiro-rodape"></div>
 
@@ -6398,7 +6610,7 @@ footer.rodape .rodape-subtitulo {
 
 <section class="pagina" id="caatingayro">
 
-<figure class="caatingayro-capa revelar"><img src="./imagens/CapaCaatingayro.png" alt="Capa do Coletivo Caatingayro, com Caroles e Yanglit"></figure>
+<figure class="caatingayro-capa revelar"><img src="https://drive.google.com/thumbnail?id=1YL59K8VDeZGHDFDlJhecvVjvVQAOnO7J&amp;sz=w2000" onerror="this.onerror=null;this.src='./imagens/CapaCaatingayro.png'" data-drive-original="https://drive.google.com/file/d/1YL59K8VDeZGHDFDlJhecvVjvVQAOnO7J/view" alt="Capa do Coletivo Caatingayro, com Caroles e Yanglit"></figure>
 
 <div class="caatingayro-cabecalho revelar"><h1>COLETIVO CAATINGAYRO</h1><h2>YANGLIT, CAROLES E A ARTE DOS ENCONTROS</h2></div>
 
@@ -6408,11 +6620,11 @@ footer.rodape .rodape-subtitulo {
 
 <p class="revelar">Vinte minutos antes de abrir as portas, o público começou a chegar. Não pararam mais. Caroles, uma das responsáveis pela sessão, recorda que foi preciso entrar no escritório da própria casa para trazer as cadeiras de lá. Não bastou. Parte da plateia assistiu ao filme em pé, outra parte sentou no corredor. A conta final varia: entre 50 e 70 pessoas, “quase 70”, diz Caroles, que não parece interessada em acertar o número, e sim em registrar o espanto.</p>
 
-<blockquote class="margem-citacao revelar">“Eu olhava para o Felipe e pensava: ‘meu Deus, o que é que tá acontecendo?’”<small>Caroles, em entrevista</small></blockquote>
+<blockquote class="margem-citacao revelar">“Eu olhava para o Felipe e pensava: ‘meu Deus, o que é que tá acontecendo?’”<small>Caroles</small></blockquote>
 
 <p class="revelar">O Felipe é Yanglit, o outro lado da dupla. Os dois tocam o dia a dia do Coletivo Caatingayro, e se chamam, de brincadeira, de Cris e Greg, em referência ao seriado americano. A sessão não tinha patrocínio, edital nem estrutura. O filme saiu do trabalho voluntário dos dois e da ajuda de amigos. Na semana anterior, com medo do esvaziamento, mandaram um recado pela rede de contatos, bem-humorado e sem margem para negociação: quem for, tem que levar mais três pessoas.</p>
 
-<p class="revelar">Funcionou. Mas o que a cena das cadeiras mostra não é só que um pedido deu certo. Mostra que existia, em Petrolina e Juazeiro, gente disposta a ocupar uma sala para ver um filme feito ali, por gente dali, sobre coisas que raramente chegam a uma tela. A pergunta que esta reportagem tenta responder é de onde saiu essa gente, e o que acontece quando alguém se dá ao trabalho de chamá-la.</p>
+<p class="revelar">Funcionou. Mas o que a cena das cadeiras mostra não é só que um pedido deu certo. Mostra que existia, em Petrolina e Juazeiro, gente disposta a ocupar uma sala para ver um filme feito ali, por gente dali, sobre coisas que raramente chegam a uma tela. Esta reportagem investiga de onde saiu essa gente e o que acontece quando alguém se dá ao trabalho de chamá-las.</p>
 
 <div class="margem-separador revelar" role="img" aria-label="Barquinhos separando os trechos da reportagem"></div>
 
@@ -6442,7 +6654,7 @@ footer.rodape .rodape-subtitulo {
 
 <p class="revelar">Muitos dos que atenderam ao chamado eram de fora de Juazeiro e não conheciam o caminho. A dupla teve de seguir à frente, indicando o percurso, numa caminhada coletiva debaixo de sol forte. Caroles guarda a cena com um misto de vergonha e riso:</p>
 
-<blockquote class="margem-citacao revelar">“A gente descendo naquele sol e eu olhava para o Felipe e pensava: ‘Meu Deus, que vergonha, a gente fazendo metade dos LGBTs andarem aqui pela orla nesse sol!’. Tinha gente que a gente nem conhecia e conheceu lá na hora. Eu olhava para ele e falava: ‘Amigo, o que é que a gente inventou para a nossa vida?’”<small>Caroles, em entrevista</small></blockquote>
+<blockquote class="margem-citacao revelar">“A gente descendo naquele sol e eu olhava para o Felipe e pensava: ‘Meu Deus, que vergonha, a gente fazendo metade dos LGBTs andarem aqui pela orla nesse sol!’. Tinha gente que a gente nem conhecia e conheceu lá na hora. Eu olhava para ele e falava: ‘Amigo, o que é que a gente inventou para a nossa vida?’”<small>Caroles</small></blockquote>
 
 <p class="revelar">A frase tem a graça de uma confissão e a precisão de um diagnóstico. O que aqueles dois “inventaram” era, afinal, uma forma de reunir desconhecidos e pô-los a caminhar juntos pela cidade, rumo a um lugar que ninguém tinha escolhido de antemão. A travessia, que na hora parecia um desastre de organização, virou o primeiro momento de cumplicidade do grupo.</p>
 
