@@ -4186,7 +4186,6 @@ nav button.ativo::after {
 
  
 
- 
 
 /* ==================================================
 
@@ -4358,11 +4357,8 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
 .controle-som, #voltarTopo {color:#000 !important; background:rgba(247,245,239,.94) !important; border:1px solid #9b9b9b;}
 
- 
 
- 
 
- 
 
 /* AJUSTES SOLICITADOS — 30/11/2026 */
 
@@ -4434,9 +4430,7 @@ footer.rodape .rodape-creditos a:hover {color:#a6b7ef !important;}
 
 }
 
- 
 
- 
 
 /* Rodapé original com nota institucional; sem caixa duplicada na abertura. */
 
@@ -4468,9 +4462,7 @@ footer.rodape .rodape-nota-institucional {
 
 }
 
- 
 
- 
 
 /* RODAPÉ FINAL: fundo off-white do site, ilustração azul preservada, textos pretos. */
 
@@ -4530,9 +4522,7 @@ footer.rodape .rodape-barquinho img {
 
 }
 
- 
 
- 
 
 /* PADRONIZAÇÃO EDITORIAL — títulos menores, caixa alta e negrito */
 
@@ -4726,9 +4716,7 @@ footer.rodape .rodape-subtitulo {
 
 }
 
- 
 
- 
 
 /* =============================================================
 
@@ -4754,7 +4742,6 @@ footer.rodape .rodape-subtitulo {
 
 #caatingayro { background: #F5DC8E; color: #3B281E; }
 
- 
 
 /* Fonte consistente, incluindo títulos e citações já formatados. */
 
@@ -4824,7 +4811,6 @@ footer.rodape .rodape-subtitulo {
 
 #caatingayro .caatingayro-artigo blockquote {border-left-color:currentColor;}
 
- 
 
 /* Capa: preservar altura da composição e mostrar a imagem sem corte. */
 
@@ -4832,7 +4818,6 @@ footer.rodape .rodape-subtitulo {
 
 #caatingayro .caatingayro-capa img {object-fit:contain;max-height:none;height:auto;}
 
- 
 
 /* Créditos de fotografia e vídeo, dentro da seção correspondente. */
 
@@ -4860,7 +4845,6 @@ footer.rodape .rodape-subtitulo {
 
 }
 
- 
 
 /* Garantir que fotografias da II Mostra sejam exibidas completas. */
 
@@ -4882,7 +4866,6 @@ footer.rodape .rodape-subtitulo {
 
 #coletivo-abdias .abdias-galeria figcaption {color:#3D1616;}
 
- 
 
 /* A faixa de barquinhos é sempre PNG transparente, sem blocos escuros. */
 
@@ -4896,7 +4879,6 @@ footer.rodape .rodape-subtitulo {
 
 }
 
- 
 
 /* Linha do tempo: apenas a cor de fundo e o texto mudam; rios azuis preservados. */
 
@@ -4918,21 +4900,80 @@ footer.rodape .rodape-subtitulo {
 
 #linha-do-tempo .tempo-detalhe {border-top-color:#b3c3d8;}
 
-/* Fundo rosé mantido, com painéis suaves para leitura confortável do vinho. */
+/* COLETIVOS: fundo uniforme, sem painéis ou cartões atrás da reportagem. */
+
+#coletivo-abdias {
+
+  background-color: #B54D4D;
+
+  color: #3D1616;
+
+}
 
 #coletivo-abdias .abdias-cabecalho,
 
-#coletivo-abdias .abdias-artigo {background:rgba(255,245,243,.78);border-radius:16px;}
+#coletivo-abdias .abdias-artigo,
 
-#coletivo-abdias .abdias-cabecalho {padding:30px 26px 36px;margin-top:16px;margin-bottom:22px;}
+#coletivo-abdias .abdias-galeria h2 {
 
-#coletivo-abdias .abdias-artigo {padding:28px;box-sizing:border-box;}
+  background: transparent;
 
-#coletivo-abdias .abdias-artigo .abdias-separador {background-color:transparent;}
+  border-radius: 0;
 
-#coletivo-abdias .abdias-galeria h2 {background:rgba(255,245,243,.82);display:table;margin:0 auto 24px;padding:12px 24px;border-radius:12px;}
+  box-shadow: none;
 
- 
+}
+
+#coletivo-abdias .abdias-cabecalho {
+
+  padding: 22px 24px 55px;
+
+  margin: 0 auto;
+
+}
+
+#coletivo-abdias .abdias-artigo {
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+/* Cor da escrita inclui detalhes abertos, legendas, títulos e links. */
+
+#coletivo-abdias :is(h1,h2,h3,h4,p,small,figcaption,blockquote,a),
+
+#coletivo-abdias .abdias-artigo p,
+
+#coletivo-abdias .abdias-galeria h2 {
+
+  color: #3D1616;
+
+}
+
+#nucleo-biruta :is(h1,h2,h3,h4,p,small,figcaption,blockquote) {
+
+  color: #2C3036;
+
+}
+
+#caatingayro :is(h1,h2,h3,h4,p,small,figcaption,blockquote) {
+
+  color: #3B281E;
+
+}
+
+/* Barquinhos continuam transparentes sobre o fundo da própria seção. */
+
+#coletivo-abdias .abdias-separador,
+
+#coletivo-abdias .barquinhos-final {
+
+  background-color: transparent;
+
+}
+
 
 </style>
 
@@ -5194,7 +5235,6 @@ footer.rodape .rodape-subtitulo {
 
   </div>
 
- 
 
   <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
