@@ -3680,6 +3680,58 @@ footer.rodape .rodape-subtitulo {
   }
 }
 
+
+/* ==============================================================
+   LINHA DO TEMPO — TODOS OS ACONTECIMENTOS À DIREITA DO RIO
+   Mantém o PNG proporcional, textos menores e SEM caixa de fundo.
+   =============================================================== */
+#linha-do-tempo #tempoPercurso > .tempo-evento,
+#linha-do-tempo #tempoPercurso > .tempo-evento.esquerda,
+#linha-do-tempo #tempoPercurso > .tempo-evento.direita {
+  left: 51% !important;
+  right: auto !important;
+  width: 46% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  justify-content: flex-start !important;
+  background: transparent !important;
+}
+#linha-do-tempo #tempoPercurso > .tempo-evento .tempo-cartao,
+#linha-do-tempo #tempoPercurso > .tempo-evento.esquerda .tempo-cartao,
+#linha-do-tempo #tempoPercurso > .tempo-evento.direita .tempo-cartao {
+  width: 100% !important;
+  max-width: none !important;
+  display: grid !important;
+  grid-template-columns: minmax(45px, .25fr) minmax(0, 1fr) !important;
+  gap: clamp(6px, .8vw, 11px) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+#linha-do-tempo #tempoPercurso > .tempo-evento .tempo-cartao::before {
+  display: none !important;
+}
+@media (max-width:720px) {
+  #linha-do-tempo #tempoPercurso > .tempo-evento,
+  #linha-do-tempo #tempoPercurso > .tempo-evento.esquerda,
+  #linha-do-tempo #tempoPercurso > .tempo-evento.direita {
+    left: 39% !important;
+    right: auto !important;
+    width: 59% !important;
+  }
+  #linha-do-tempo #tempoPercurso > .tempo-evento .tempo-cartao,
+  #linha-do-tempo #tempoPercurso > .tempo-evento.esquerda .tempo-cartao,
+  #linha-do-tempo #tempoPercurso > .tempo-evento.direita .tempo-cartao {
+    display: block !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+}
+
 </style>
  
 </head>
