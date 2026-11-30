@@ -6092,6 +6092,440 @@ footer.rodape .rodape-subtitulo {
 
 }
 
+/* ================================================================
+
+   LINHA DO TEMPO — IMAGEM ATRÁS DOS ANOS E DAS INFORMAÇÕES
+
+   Estrutura: TÍTULO + SUBTÍTULO -> PERCURSO ILUSTRADO COM TEXTOS
+
+   A IMAGEM É ÚNICA, NÃO REPETIDA, E NÃO INVADE AS FONTES OU O RODAPÉ
+
+   ================================================================ */
+
+#linha-do-tempo {
+
+  position: relative;
+
+  isolation: isolate;
+
+  background: #F7F5EF !important;
+
+  color: #000000 !important;
+
+}
+
+#linha-do-tempo > .tempo-abertura {
+
+  position: relative;
+
+  z-index: 2;
+
+  padding: 76px 24px 62px !important;
+
+  background: #F7F5EF !important;
+
+  text-align: center;
+
+}
+
+#linha-do-tempo .tempo-titulo {
+
+  font-family: Arial, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: clamp(32px, 4.8vw, 62px) !important;
+
+  color: #193D60 !important;
+
+  text-transform: uppercase;
+
+}
+
+#linha-do-tempo .tempo-subtitulo {
+
+  font-family: Arial, sans-serif !important;
+
+  font-size: clamp(18px, 1.85vw, 27px) !important;
+
+  line-height: 1.4 !important;
+
+  color: #000000 !important;
+
+}
+
+#linha-do-tempo #tempoPercurso.tempo-percurso {
+
+  position: relative !important;
+
+  isolation: isolate !important;
+
+  width: 100% !important;
+
+  max-width: 1500px !important;
+
+  margin: 0 auto !important;
+
+  padding: 55px 4.5% 95px !important;
+
+  overflow: hidden !important;
+
+  background: transparent !important;
+
+}
+
+/* A ilustração ocupa SOMENTE o percurso, abaixo do cabeçalho. */
+
+#linha-do-tempo #tempoPercurso > .tempo-rio-imagem {
+
+  display: block !important;
+
+  position: absolute !important;
+
+  z-index: 0 !important;
+
+  inset: 0 !important;
+
+  left: 0 !important;
+
+  top: 0 !important;
+
+  right: 0 !important;
+
+  bottom: 0 !important;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  opacity: 1 !important;
+
+  transform: none !important;
+
+  margin: 0 !important;
+
+  background: none !important;
+
+  pointer-events: none !important;
+
+  overflow: hidden !important;
+
+}
+
+#linha-do-tempo #tempoPercurso > .tempo-rio-imagem img {
+
+  display: block !important;
+
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  max-width: none !important;
+
+  object-fit: fill !important;
+
+  object-position: center top !important;
+
+  opacity: 1 !important;
+
+  visibility: visible !important;
+
+}
+
+/* Remoção definitiva do rio vetorial antigo. */
+
+#linha-do-tempo .tempo-rio,
+
+#linha-do-tempo .rio-margem,
+
+#linha-do-tempo .rio-agua,
+
+#linha-do-tempo .rio-brilho,
+
+#linha-do-tempo .rio-afluente,
+
+#linha-do-tempo .tempo-peixe,
+
+#linha-do-tempo .tempo-visual {
+
+  display: none !important;
+
+}
+
+/* Todos os marcos pertencem à camada ACIMA da ilustração. */
+
+#linha-do-tempo #tempoPercurso .tempo-evento,
+
+#linha-do-tempo #tempoPercurso .tempo-evento.esquerda,
+
+#linha-do-tempo #tempoPercurso .tempo-evento.direita {
+
+  position: relative !important;
+
+  z-index: 2 !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+
+  justify-content: flex-start !important;
+
+  width: 100% !important;
+
+  min-height: clamp(300px, 28vw, 420px) !important;
+
+  margin: 0 !important;
+
+  padding: 40px 0 !important;
+
+  background: transparent !important;
+
+}
+
+/* Anos e textos seguem a correnteza, sobre a área da imagem.
+
+   Alternância suave de posição, mantendo os dados legíveis. */
+
+#linha-do-tempo #tempoPercurso .tempo-evento.esquerda {
+
+  padding-left: 29% !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-evento.direita {
+
+  padding-left: 38% !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-evento .tempo-cartao,
+
+#linha-do-tempo #tempoPercurso .tempo-evento.esquerda .tempo-cartao,
+
+#linha-do-tempo #tempoPercurso .tempo-evento.direita .tempo-cartao {
+
+  position: relative !important;
+
+  z-index: 2 !important;
+
+  display: grid !important;
+
+  grid-template-columns: minmax(110px, .28fr) minmax(0, 1fr) !important;
+
+  align-items: start !important;
+
+  gap: clamp(16px, 2.1vw, 34px) !important;
+
+  width: 100% !important;
+
+  max-width: 940px !important;
+
+  margin: 0 !important;
+
+  padding: 16px 12px !important;
+
+  border: 0 !important;
+
+  border-radius: 0 !important;
+
+  background: transparent !important;
+
+  box-shadow: none !important;
+
+  transform: none !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-cartao::before {
+
+  display: none !important;
+
+  content: none !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-ano,
+
+#linha-do-tempo #tempoPercurso .tempo-ano.intervalo {
+
+  display: block !important;
+
+  grid-column: 1 !important;
+
+  font-family: Arial, sans-serif !important;
+
+  font-size: clamp(37px, 5.0vw, 70px) !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1.02 !important;
+
+  color: #286C9E !important;
+
+  overflow-wrap: anywhere !important;
+
+  white-space: normal !important;
+
+  letter-spacing: -.03em !important;
+
+  margin: 0 !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-ano.intervalo {
+
+  font-size: clamp(26px, 3.1vw, 42px) !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-informacoes {
+
+  grid-column: 2 !important;
+
+  min-width: 0 !important;
+
+  padding: 0 0 0 18px !important;
+
+  margin: 0 !important;
+
+  border-left: 1px solid rgba(40,108,158,.35) !important;
+
+  background: transparent !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-evento-titulo {
+
+  font-family: Arial, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: clamp(19px, 1.9vw, 27px) !important;
+
+  line-height: 1.22 !important;
+
+  color: #173B57 !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-evento-resumo,
+
+#linha-do-tempo #tempoPercurso .tempo-detalhe p {
+
+  font-family: Arial, sans-serif !important;
+
+  font-size: clamp(15px, 1.15vw, 18px) !important;
+
+  line-height: 1.55 !important;
+
+  color: #17212A !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-botao {
+
+  font-family: Arial, sans-serif !important;
+
+  font-size: 11px !important;
+
+  font-weight: 700 !important;
+
+  line-height: 1.25 !important;
+
+  color: #286C9E !important;
+
+  border-bottom: 1px solid #286C9E !important;
+
+  background: transparent !important;
+
+}
+
+#linha-do-tempo .tempo-fontes {
+
+  position: relative !important;
+
+  z-index: 2 !important;
+
+  background: #F7F5EF !important;
+
+}
+
+@media (max-width: 980px) {
+
+  #linha-do-tempo #tempoPercurso .tempo-evento.esquerda {padding-left: 18% !important;}
+
+  #linha-do-tempo #tempoPercurso .tempo-evento.direita {padding-left: 25% !important;}
+
+  #linha-do-tempo #tempoPercurso .tempo-evento .tempo-cartao {
+
+    grid-template-columns: 1fr !important;
+
+    gap: 10px !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-informacoes {
+
+    grid-column: 1 !important;
+
+  }
+
+}
+
+@media (max-width: 620px) {
+
+  #linha-do-tempo #tempoPercurso.tempo-percurso {
+
+    padding: 20px 12px 60px !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-evento,
+
+  #linha-do-tempo #tempoPercurso .tempo-evento.esquerda,
+
+  #linha-do-tempo #tempoPercurso .tempo-evento.direita {
+
+    min-height: 300px !important;
+
+    padding: 24px 0 24px 19% !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-evento .tempo-cartao {
+
+    grid-template-columns: 1fr !important;
+
+    gap: 10px !important;
+
+    background: rgba(247,245,239,.78) !important;
+
+    border-radius: 8px !important;
+
+    padding: 12px !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-ano,
+
+  #linha-do-tempo #tempoPercurso .tempo-ano.intervalo {
+
+    font-size: clamp(29px, 8vw, 44px) !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-evento-titulo {
+
+    font-size: 19px !important;
+
+  }
+
+}
+
 </style>
 
  
@@ -7112,12 +7546,6 @@ footer.rodape .rodape-subtitulo {
 
 <section class="pagina" id="linha-do-tempo">
 
-<div class="tempo-rio-imagem" aria-hidden="true">
-
-  <img src="./imagens/LINHA DO TEMPO.png" alt="" loading="eager" decoding="async">
-
-</div>
-
 <div class="tempo-abertura">
 
 <h1 class="tempo-titulo">
@@ -7144,7 +7572,15 @@ footer.rodape .rodape-subtitulo {
 
 <div class="tempo-percurso" id="tempoPercurso">
 
-<!-- RIO COM MEANDROS -->
+<!-- A ILUSTRAÇÃO ORIGINAL FORMA O FUNDO DA LINHA DO TEMPO.
+
+     TODOS OS ANOS E TEXTOS APARECEM SOBRE ELA. -->
+
+<div class="tempo-rio-imagem" aria-hidden="true">
+
+  <img src="./imagens/LINHA DO TEMPO.png" alt="" loading="eager" decoding="async">
+
+</div>
 
  
 
