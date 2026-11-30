@@ -4186,6 +4186,7 @@ nav button.ativo::after {
 
  
 
+
 /* ==================================================
 
    PADRÃO EDITORIAL 2026.2 — ARIAL / FUNDO OFF-WHITE
@@ -4356,6 +4357,9 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
 .controle-som, #voltarTopo {color:#000 !important; background:rgba(247,245,239,.94) !important; border:1px solid #9b9b9b;}
 
+
+
+
 /* AJUSTES SOLICITADOS — 30/11/2026 */
 
 /* A imagem de barquinhos é transparente; não desenhar faixa preta atrás. */
@@ -4426,6 +4430,8 @@ footer.rodape .rodape-creditos a:hover {color:#a6b7ef !important;}
 
 }
 
+
+
 /* Rodapé original com nota institucional; sem caixa duplicada na abertura. */
 
 footer.rodape {height:auto !important; min-height:380px; overflow:hidden;}
@@ -4455,6 +4461,8 @@ footer.rodape .rodape-nota-institucional {
   footer.rodape .rodape-nota-institucional {font-size:12px;padding:4px 22px 28px;}
 
 }
+
+
 
 /* RODAPÉ FINAL: fundo off-white do site, ilustração azul preservada, textos pretos. */
 
@@ -4513,6 +4521,8 @@ footer.rodape .rodape-barquinho img {
   filter: brightness(0);
 
 }
+
+
 
 /* PADRONIZAÇÃO EDITORIAL — títulos menores, caixa alta e negrito */
 
@@ -4706,6 +4716,8 @@ footer.rodape .rodape-subtitulo {
 
 }
 
+
+
 /* =============================================================
 
    IDENTIDADES VISUAIS POR REPORTAGEM — NOVEMBRO DE 2026
@@ -4729,6 +4741,7 @@ footer.rodape .rodape-subtitulo {
 #coletivo-abdias { background: #B54D4D; color: #3D1616; }
 
 #caatingayro { background: #F5DC8E; color: #3B281E; }
+
 
 /* Fonte consistente, incluindo títulos e citações já formatados. */
 
@@ -4798,11 +4811,13 @@ footer.rodape .rodape-subtitulo {
 
 #caatingayro .caatingayro-artigo blockquote {border-left-color:currentColor;}
 
+
 /* Capa: preservar altura da composição e mostrar a imagem sem corte. */
 
 #nucleo-biruta .biruta-capa img,
 
 #caatingayro .caatingayro-capa img {object-fit:contain;max-height:none;height:auto;}
+
 
 /* Créditos de fotografia e vídeo, dentro da seção correspondente. */
 
@@ -4830,6 +4845,7 @@ footer.rodape .rodape-subtitulo {
 
 }
 
+
 /* Garantir que fotografias da II Mostra sejam exibidas completas. */
 
 #coletivo-abdias .abdias-galeria {background:transparent;clear:both;margin-top:60px;}
@@ -4850,6 +4866,7 @@ footer.rodape .rodape-subtitulo {
 
 #coletivo-abdias .abdias-galeria figcaption {color:#3D1616;}
 
+
 /* A faixa de barquinhos é sempre PNG transparente, sem blocos escuros. */
 
 #nucleo-biruta .margem-separador, #nucleo-biruta .barquinhos-final,
@@ -4861,6 +4878,7 @@ footer.rodape .rodape-subtitulo {
   background-color:transparent !important;
 
 }
+
 
 /* Linha do tempo: apenas a cor de fundo e o texto mudam; rios azuis preservados. */
 
@@ -4955,6 +4973,8 @@ footer.rodape .rodape-subtitulo {
   background-color: transparent;
 
 }
+
+
 
 /* LINHA DO TEMPO: RESTAURADA A DIAGRAMAÇÃO ANTERIOR.
 
@@ -5100,6 +5120,8 @@ footer.rodape .rodape-subtitulo {
 
 }
 
+
+
 /* ==========================================================
 
    CONTINUAÇÃO DO RIO: IMAGEM ORIGINAL + LEITO VETORIAL
@@ -5189,6 +5211,8 @@ footer.rodape .rodape-subtitulo {
   #linha-do-tempo #continuacaoRioLeito {stroke-width:clamp(24px,5vw,48px)!important;}
 
 }
+
+
 
 /* ============================================================
 
@@ -5366,6 +5390,8 @@ footer.rodape .rodape-subtitulo {
 
 }
 
+
+
 /* ==============================================================
 
    AJUSTES EDITORIAIS: RIO SEM AMPLIAÇÃO, LETRA INICIAL E RODAPÉ
@@ -5473,6 +5499,7 @@ footer.rodape p {color:#000!important;}
 #coletivo-abdias .respiro-rodape {background:#B54D4D!important;}
 
 #caatingayro .respiro-rodape {background:#F5DC8E!important;}
+
 
 /* O PNG foi criado no tamanho correto: jamais ampliá-lo ou esticá-lo. */
 
@@ -5640,6 +5667,8 @@ footer.rodape p {color:#000!important;}
 
 }
 
+
+
 /* Ilha do Fogo: corrigir a camada invisível sem alterar a composição da capa. */
 
 #inicio .continuacao-capa { position: relative; isolation: isolate; }
@@ -5669,6 +5698,356 @@ footer.rodape p {color:#000!important;}
 }
 
 #inicio .reportagem { position: relative; z-index: 2; }
+
+
+/* ===============================================================
+
+   LINHA DO TEMPO — ACOMPANHA O PERCURSO DA ILUSTRAÇÃO ORIGINAL
+
+   Imagem intacta, sem ampliar, esticar ou substituir o PNG.
+
+   =============================================================== */
+
+#linha-do-tempo #tempoPercurso {
+
+  --rio-imagem-altura: 2000px;
+
+  position: relative !important;
+
+  isolation: isolate !important;
+
+  width: 100% !important;
+
+  max-width: 1500px !important;
+
+  min-height: var(--rio-imagem-altura) !important;
+
+  height: var(--rio-imagem-altura) !important;
+
+  padding: 0 !important;
+
+  margin: 0 auto 48px !important;
+
+  overflow: visible !important;
+
+  background: transparent !important;
+
+}
+
+#linha-do-tempo #tempoPercurso > #imagemRioOriginal {
+
+  position: absolute !important;
+
+  z-index: 0 !important;
+
+  top: 0 !important;
+
+  left: 0 !important;
+
+  width: auto !important;
+
+  height: auto !important;
+
+  max-width: min(49%, 100%) !important;
+
+  max-height: none !important;
+
+  object-fit: contain !important;
+
+  object-position: left top !important;
+
+  transform: none !important;
+
+  opacity: 1 !important;
+
+  pointer-events: none !important;
+
+}
+
+#linha-do-tempo #tempoPercurso > .tempo-evento,
+
+#linha-do-tempo #tempoPercurso > .tempo-evento.margem-direita,
+
+#linha-do-tempo #tempoPercurso > .tempo-evento.margem-esquerda {
+
+  position: absolute !important;
+
+  z-index: 2 !important;
+
+  top: var(--rio-y) !important;
+
+  left: var(--rio-x) !important;
+
+  right: auto !important;
+
+  bottom: auto !important;
+
+  transform: translateY(-50%) !important;
+
+  display: block !important;
+
+  width: 45% !important;
+
+  height: auto !important;
+
+  min-height: 0 !important;
+
+  padding: 0 !important;
+
+  margin: 0 !important;
+
+  overflow: visible !important;
+
+  background: transparent !important;
+
+}
+
+#linha-do-tempo #tempoPercurso > .tempo-evento.margem-esquerda { width: 42% !important; }
+
+#linha-do-tempo #tempoPercurso .tempo-cartao,
+
+#linha-do-tempo #tempoPercurso .tempo-evento.margem-direita .tempo-cartao,
+
+#linha-do-tempo #tempoPercurso .tempo-evento.margem-esquerda .tempo-cartao {
+
+  position: relative !important;
+
+  z-index: 2 !important;
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  border: 0 !important;
+
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  display: grid !important;
+
+  grid-template-columns: clamp(58px, 7.2vw, 92px) minmax(0, 1fr) !important;
+
+  column-gap: clamp(8px, 1.4vw, 18px) !important;
+
+  align-items: start !important;
+
+  transform: none !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-cartao::before {display:none !important;content:none !important;}
+
+#linha-do-tempo #tempoPercurso .tempo-ano,
+
+#linha-do-tempo #tempoPercurso .tempo-ano.intervalo {
+
+  grid-column: 1 !important;
+
+  font: 700 clamp(24px, 2.7vw, 40px)/1.1 Arial, sans-serif !important;
+
+  letter-spacing: -.025em !important;
+
+  color: #285A8C !important;
+
+  white-space: normal !important;
+
+  overflow-wrap: anywhere !important;
+
+  margin: 0 !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-informacoes {
+
+  grid-column: 2 !important;
+
+  min-width: 0 !important;
+
+  padding: 0 0 0 12px !important;
+
+  margin: 0 !important;
+
+  border: none !important;
+
+  border-left: 1px solid rgba(40,108,158,.26) !important;
+
+  background: transparent !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-evento-titulo {
+
+  font: 700 clamp(12px, 1.13vw, 16px)/1.22 Arial, sans-serif !important;
+
+  color: #183B54 !important;
+
+  margin: 0 0 5px !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-evento-resumo {
+
+  font: 400 clamp(10px, .94vw, 13px)/1.38 Arial, sans-serif !important;
+
+  color: #182831 !important;
+
+  margin: 0 0 5px !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-botao {
+
+  font: 700 10px/1.2 Arial, sans-serif !important;
+
+  color: #285A8C !important;
+
+  margin: 2px 0 0 !important;
+
+  padding: 0 0 3px !important;
+
+  background: transparent !important;
+
+  border: 0 !important;
+
+  border-bottom: 1px solid rgba(40,108,158,.38) !important;
+
+}
+
+#linha-do-tempo #tempoPercurso .tempo-detalhe { display:none !important; }
+
+/* A página de 13 marcos mantém a imagem natural como referência.
+
+   No celular, a imagem fica à esquerda e os marcos fluem em coluna
+
+   para não cortar conteúdo nem criar sobreposição. */
+
+@media(max-width:800px) {
+
+  #linha-do-tempo #tempoPercurso {
+
+    height:auto !important;
+
+    min-height:0 !important;
+
+    padding: 0 12px 32px !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso > #imagemRioOriginal {
+
+    position:absolute !important;
+
+    width:auto !important;
+
+    max-width:42% !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso > .tempo-evento,
+
+  #linha-do-tempo #tempoPercurso > .tempo-evento.margem-direita,
+
+  #linha-do-tempo #tempoPercurso > .tempo-evento.margem-esquerda {
+
+    position: relative !important;
+
+    top: auto !important;
+
+    left: auto !important;
+
+    width: 59% !important;
+
+    margin: 0 0 0 auto !important;
+
+    padding: 18px 0 !important;
+
+    transform: none !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-cartao {
+
+    display:grid !important;
+
+    grid-template-columns:1fr !important;
+
+    gap: 6px !important;
+
+  }
+
+  #linha-do-tempo #tempoPercurso .tempo-ano,
+
+  #linha-do-tempo #tempoPercurso .tempo-ano.intervalo {font-size:22px !important;}
+
+  #linha-do-tempo #tempoPercurso .tempo-informacoes {grid-column:1 !important;}
+
+  #linha-do-tempo #tempoPercurso .tempo-evento-titulo {font-size:12px !important;}
+
+  #linha-do-tempo #tempoPercurso .tempo-evento-resumo {font-size:11px !important;}
+
+}
+
+/* Letra capitular apenas no PRIMEIRO parágrafo das reportagens. */
+
+#inicio .corpo-reportagem p.primeiro-paragrafo::first-letter,
+
+#a-margem .texto-margem p.primeiro-paragrafo::first-letter,
+
+#nucleo-biruta .biruta-artigo p.primeiro-paragrafo::first-letter,
+
+#coletivo-abdias .abdias-artigo p.primeiro-paragrafo::first-letter,
+
+#caatingayro .caatingayro-artigo p.primeiro-paragrafo::first-letter,
+
+#lugares .texto p:first-of-type::first-letter {
+
+  float: left !important;
+
+  font: 700 3.2em/.82 Arial, sans-serif !important;
+
+  padding: .06em .1em 0 0 !important;
+
+  margin: 0 !important;
+
+}
+
+#inicio .corpo-reportagem p.primeiro-paragrafo::first-letter,
+
+#a-margem .texto-margem p.primeiro-paragrafo::first-letter,
+
+#nucleo-biruta .biruta-artigo p.primeiro-paragrafo::first-letter,
+
+#lugares .texto p:first-of-type::first-letter {color:#285A8C !important;}
+
+#coletivo-abdias .abdias-artigo p.primeiro-paragrafo::first-letter {color:#7B001B !important;}
+
+#caatingayro .caatingayro-artigo p.primeiro-paragrafo::first-letter {color:#B87912 !important;}
+
+/* Os demais parágrafos recebem tipografia normal e não repetem o destaque. */
+
+#nucleo-biruta .biruta-artigo p:not(.primeiro-paragrafo)::first-letter,
+
+#coletivo-abdias .abdias-artigo p:not(.primeiro-paragrafo)::first-letter,
+
+#caatingayro .caatingayro-artigo p:not(.primeiro-paragrafo)::first-letter {
+
+  float:none !important;
+
+  font:inherit !important;
+
+  padding:0 !important;
+
+  color:inherit !important;
+
+}
+
 
 </style>
 
@@ -5723,8 +6102,6 @@ footer.rodape p {color:#000!important;}
       <button type="button" data-pagina="coletivo-abdias">Coletivo Abdias</button>
 
       <button type="button" data-pagina="caatingayro">Caatingayro</button>
-
-      <button type="button" data-pagina="artistas">Artistas</button>
 
       <button type="button" data-pagina="lugares">Lugares</button>
 
@@ -5929,6 +6306,7 @@ footer.rodape p {color:#000!important;}
  
 
   </div>
+
 
   <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
@@ -6690,6 +7068,7 @@ footer.rodape p {color:#000!important;}
 
 <section class="pagina" id="linha-do-tempo">
 
+
 <div class="tempo-abertura">
 
 <h1 class="tempo-titulo">
@@ -6726,7 +7105,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 1975 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:5.3%;--rio-x:37%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 1975" class="tempo-ano">1975</span><div class="tempo-informacoes">
 
@@ -6752,7 +7131,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 1986 -->
 
-<div class="tempo-evento direita revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:12.7%;--rio-x:30%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 1986" class="tempo-ano">1986</span><div class="tempo-informacoes">
 
@@ -6776,7 +7155,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 1991 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:20.1%;--rio-x:41%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 1991" class="tempo-ano">1991</span><div class="tempo-informacoes">
 
@@ -6798,7 +7177,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 1995 -->
 
-<div class="tempo-evento direita revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:27.5%;--rio-x:33%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 1995" class="tempo-ano">1995</span><div class="tempo-informacoes">
 
@@ -6822,7 +7201,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 1996 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:34.9%;--rio-x:40%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 1996" class="tempo-ano">1996</span><div class="tempo-informacoes">
 
@@ -6846,7 +7225,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2002 -->
 
-<div class="tempo-evento direita revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:42.3%;--rio-x:32%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2002" class="tempo-ano">2002</span><div class="tempo-informacoes">
 
@@ -6870,7 +7249,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2005 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:49.7%;--rio-x:43%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2005" class="tempo-ano">2005</span><div class="tempo-informacoes">
 
@@ -6892,7 +7271,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2005 - 2010 -->
 
-<div class="tempo-evento direita revelar">
+<div class="tempo-evento margem-direita revelar" style="--rio-y:57.1%;--rio-x:35%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2005 - 2010" class="tempo-ano intervalo">2005 - 2010</span><div class="tempo-informacoes">
 
@@ -6916,7 +7295,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2010 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-esquerda revelar" style="--rio-y:64.5%;--rio-x:6%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2010" class="tempo-ano">2010</span><div class="tempo-informacoes">
 
@@ -6938,7 +7317,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2013 - 2015 -->
 
-<div class="tempo-evento direita revelar">
+<div class="tempo-evento margem-esquerda revelar" style="--rio-y:71.9%;--rio-x:13%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2013 - 2015" class="tempo-ano intervalo">2013 - 2015</span><div class="tempo-informacoes">
 
@@ -6966,7 +7345,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2020 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-esquerda revelar" style="--rio-y:79.3%;--rio-x:5%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2020" class="tempo-ano">2020</span><div class="tempo-informacoes">
 
@@ -6988,7 +7367,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2023 -->
 
-<div class="tempo-evento direita revelar">
+<div class="tempo-evento margem-esquerda revelar" style="--rio-y:86.7%;--rio-x:12%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2023" class="tempo-ano">2023</span><div class="tempo-informacoes">
 
@@ -7010,7 +7389,7 @@ footer.rodape p {color:#000!important;}
 
 <!-- 2024 - 2026 -->
 
-<div class="tempo-evento esquerda revelar">
+<div class="tempo-evento margem-esquerda revelar" style="--rio-y:94.1%;--rio-x:7%;">
 
 <div class="tempo-cartao"><span aria-label="Ano: 2024 - 2026" class="tempo-ano intervalo">2024 - 2026</span><div class="tempo-informacoes">
 
@@ -7465,78 +7844,6 @@ footer.rodape p {color:#000!important;}
 <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
 <div class="respiro-rodape"></div>
-
-</section>
-
- 
-
-<!-- ==================================================
-
-     ARTISTAS
-
-================================================== -->
-
- 
-
-<section class="pagina" id="artistas">
-
- 
-
-  <div class="pagina-abertura">
-
- 
-
-    <h1 class="pagina-titulo">
-
-      ARTISTAS
-
-    </h1>
-
- 
-
-    <p class="pagina-descricao">
-
-      Pessoas que criam e transformam as formas de representar o Sertão.
-
-    </p>
-
- 
-
-  </div>
-
- 
-
-  <div class="conteudo">
-
- 
-
-    <div class="texto">
-
- 
-
-      <p>
-
-        Espaço reservado para as trajetórias e produções dos artistas.
-
-      </p>
-
- 
-
-    </div>
-
- 
-
-  </div>
-
- 
-
-  <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
-
- 
-
-  <div class="respiro-rodape"></div>
-
- 
 
 </section>
 
@@ -8004,6 +8311,7 @@ const iconeSom = document.getElementById(
 
 let paginaAtual = "inicio";
 
+
 /* Cor do rodapé corresponde à página exibida. */
 
 const coresRodapePorPagina = {
@@ -8020,8 +8328,6 @@ const coresRodapePorPagina = {
 
   'caatingayro':'#F5DC8E',
 
-  'artistas':'#F7F5EF',
-
   'lugares':'#F7F5EF'
 
 };
@@ -8035,6 +8341,7 @@ function sincronizarCorRodape(id) {
 }
 
 sincronizarCorRodape('inicio');
+
 
 let usuarioDesativouSom = false;
 
@@ -9228,9 +9535,13 @@ atualizarVoltarTopo();
 
  
 
-/* A ilustração atualizada determina o percurso completo, sem criar outro rio. */
 
-(function ajustarMarcosPelaImagem() {
+
+/* A imagem é sempre exibida na escala natural (ou menor).
+
+   Os marcos acompanham sua altura, sem ampliar o PNG. */
+
+(function distribuirMarcosPelaImagem() {
 
   const percurso = document.getElementById('tempoPercurso');
 
@@ -9242,13 +9553,11 @@ atualizarVoltarTopo();
 
     if (!imagem.naturalWidth || !imagem.naturalHeight) return;
 
+    if (window.matchMedia('(max-width:800px)').matches) return;
+
     const alturaImagem = imagem.getBoundingClientRect().height;
 
-    const n = percurso.querySelectorAll('.tempo-evento').length || 13;
-
-    if (alturaImagem < 1) return;
-
-    percurso.style.setProperty('--altura-marco', Math.max(95, alturaImagem / n) + 'px');
+    if (alturaImagem > 0) percurso.style.setProperty('--rio-imagem-altura', alturaImagem + 'px');
 
   }
 
@@ -9256,11 +9565,10 @@ atualizarVoltarTopo();
 
   window.addEventListener('resize', ajustar, {passive:true});
 
-  if ('ResizeObserver' in window) new ResizeObserver(ajustar).observe(percurso);
-
   ajustar();
 
 })();
+
 
 </script>
 
