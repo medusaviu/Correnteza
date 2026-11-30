@@ -7896,11 +7896,17 @@ footer.rodape .rodape-subtitulo {
 
 #eu-artista-e-jornalista .eu-artista-capa {
 
-  width: min(1200px, 100%);
+  width: 100%;
 
-  margin: 0 auto;
+  max-width: none;
+
+  height: clamp(280px, 38vw, 490px);
+
+  margin: 0 0 38px;
 
   padding: 0;
+
+  overflow: hidden;
 
   background: transparent;
 
@@ -7912,13 +7918,25 @@ footer.rodape .rodape-subtitulo {
 
   width: 100%;
 
-  height: auto;
+  height: 100%;
 
-  max-width: 100%;
+  max-width: none;
 
-  object-fit: contain;
+  object-fit: cover;
 
-  object-position: center;
+  object-position: center center;
+
+}
+
+@media (max-width: 700px) {
+
+  #eu-artista-e-jornalista .eu-artista-capa {
+
+    height: clamp(240px, 60vw, 360px);
+
+    margin-bottom: 26px;
+
+  }
 
 }
 
