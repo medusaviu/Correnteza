@@ -5668,6 +5668,167 @@ footer.rodape p {color:#000!important;}
 }
 
 
+
+/* ================================================================
+
+   CAPA E RODAPÉ — ILUSTRAÇÕES COMPLETAS, SEM CORTE
+
+   Conserva a escala anterior; permite transbordar sobre seções.
+
+   ================================================================ */
+
+
+/* A capa continua com a mesma altura e a mesma escala visual,
+
+   mas o PNG deixa de ser recortado pelas bordas do contêiner. */
+
+#inicio .capa {
+
+  overflow: visible !important;
+
+  position: relative;
+
+  z-index: 2;
+
+  isolation: isolate;
+
+}
+
+#inicio .capa .capa-imagem {
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 0 !important;
+
+  overflow: visible !important;
+
+  pointer-events: none;
+
+}
+
+#inicio .capa .capa-imagem img {
+
+  display: block;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  object-fit: contain !important;  /* nenhuma parte do PNG é descartada */
+
+  object-position: center center !important;
+
+  transform: scale(1.025) !important; /* escala da capa já usada */
+
+  transform-origin: center center;
+
+  overflow: visible !important;
+
+}
+
+#inicio .capa .capa-conteudo,
+
+#inicio .capa .capa-descer {
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+#inicio .capa .capa-descer {
+
+  position: absolute;
+
+}
+
+#inicio .continuacao-capa {
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+
+/* O rodapé preserva sua arte azul e o zoom existente de 1.28.
+
+   Antes, object-fit: cover e overflow:hidden cortavam a ilustração. */
+
+footer.rodape {
+
+  overflow: visible !important;
+
+  position: relative;
+
+  z-index: 3;
+
+  isolation: isolate;
+
+}
+
+footer.rodape .rodape-fundo {
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 0 !important;
+
+  overflow: visible !important;
+
+  pointer-events: none;
+
+}
+
+footer.rodape .rodape-fundo img {
+
+  display: block;
+
+  width: 100% !important;
+
+  height: 100% !important;
+
+  object-fit: contain !important; /* imagem inteira, sem corte */
+
+  object-position: center center !important;
+
+  transform: scale(1.28) !important; /* mesma ampliação do código original */
+
+  transform-origin: center center;
+
+  overflow: visible !important;
+
+}
+
+footer.rodape .rodape-conteudo,
+
+footer.rodape .rodape-nota-institucional {
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+footer.rodape .rodape-barquinho {
+
+  z-index: 3;
+
+}
+
+
+/* Ilha do Fogo em preto, mantendo o arquivo e a transparência. */
+
+img[src*="ILHA DO FOGO.PNG.png"] {
+
+  filter: brightness(0) !important;
+
+}
+
+
 </style>
 
  
