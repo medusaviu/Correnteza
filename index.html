@@ -2617,6 +2617,96 @@ footer.rodape .rodape-subtitulo {
   #linha-do-tempo #continuacaoRioLeito {stroke-width:clamp(24px,5vw,48px)!important;}
 }
 
+
+/* ============================================================
+   LINHA DO TEMPO — APENAS A IMAGEM ORIGINAL ATUALIZADA
+   Nenhuma continuação vetorial, repetição, corte ou distorção.
+   A altura dos 13 marcos acompanha a altura real do PNG.
+   ============================================================ */
+#linha-do-tempo #tempoPercurso {
+  --altura-marco: 255px;
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: visible !important;
+  max-width: 1600px !important;
+  margin-inline: auto !important;
+  padding: 0 22px 24px !important;
+}
+#linha-do-tempo #tempoPercurso > #imagemRioOriginal {
+  position: absolute !important;
+  z-index: 0 !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: left top !important;
+  transform: none !important;
+  opacity: 1 !important;
+  display: block !important;
+  pointer-events: none !important;
+}
+#linha-do-tempo #tempoPercurso > .continuacao-rio,
+#linha-do-tempo #tempoPercurso > .tempo-rio { display: none !important; }
+#linha-do-tempo #tempoPercurso > .tempo-evento,
+#linha-do-tempo #tempoPercurso > .tempo-evento.esquerda,
+#linha-do-tempo #tempoPercurso > .tempo-evento.direita {
+  position: relative !important;
+  z-index: 2 !important;
+  min-height: var(--altura-marco) !important;
+  padding: 20px 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  overflow: visible !important;
+}
+#linha-do-tempo #tempoPercurso .tempo-cartao,
+#linha-do-tempo #tempoPercurso .tempo-evento.esquerda .tempo-cartao,
+#linha-do-tempo #tempoPercurso .tempo-evento.direita .tempo-cartao {
+  width: 73% !important;
+  max-width: none !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  display: grid !important;
+  grid-template-columns: minmax(115px, .58fr) minmax(0, 1.7fr) !important;
+  gap: clamp(14px, 2vw, 28px) !important;
+}
+#linha-do-tempo #tempoPercurso .tempo-cartao::before { display: none !important; }
+#linha-do-tempo #tempoPercurso .tempo-ano,
+#linha-do-tempo #tempoPercurso .tempo-ano.intervalo {
+  font: 700 clamp(32px, 4.2vw, 59px)/1.05 Arial, sans-serif !important;
+  color: #285A8C !important;
+  white-space: normal !important;
+}
+#linha-do-tempo #tempoPercurso .tempo-evento-titulo {
+  font: 700 clamp(18px, 1.65vw, 26px)/1.22 Arial, sans-serif !important;
+}
+#linha-do-tempo #tempoPercurso .tempo-evento-resumo,
+#linha-do-tempo #tempoPercurso .tempo-detalhe p {
+  font: 400 clamp(14px, 1.13vw, 17px)/1.5 Arial, sans-serif !important;
+}
+@media(max-width: 760px) {
+  #linha-do-tempo #tempoPercurso { padding: 0 10px 20px !important; }
+  #linha-do-tempo #tempoPercurso .tempo-cartao,
+  #linha-do-tempo #tempoPercurso .tempo-evento.esquerda .tempo-cartao,
+  #linha-do-tempo #tempoPercurso .tempo-evento.direita .tempo-cartao {
+    width: 72% !important;
+    grid-template-columns: 1fr !important;
+    gap: 7px !important;
+  }
+  #linha-do-tempo #tempoPercurso .tempo-ano,
+  #linha-do-tempo #tempoPercurso .tempo-ano.intervalo {font-size: clamp(23px, 6vw, 38px) !important;}
+  #linha-do-tempo #tempoPercurso .tempo-informacoes {grid-column: 1 !important;}
+  #linha-do-tempo #tempoPercurso .tempo-evento-titulo {font-size: 15px !important;}
+  #linha-do-tempo #tempoPercurso .tempo-evento-resumo,
+  #linha-do-tempo #tempoPercurso .tempo-detalhe p {font-size: 13px !important;}
+}
+
 </style>
  
 </head>
@@ -3144,8 +3234,6 @@ footer.rodape .rodape-subtitulo {
 <div class="tempo-percurso" id="tempoPercurso">
 <!-- Ilustração original mantida intacta: início do rio. -->
 <img class="tempo-imagem-original" id="imagemRioOriginal" src="./imagens/LINHA DO TEMPO.png" alt="" aria-hidden="true" loading="eager" decoding="async">
-<!-- Extensão vetorial contínua, criada pelo site apenas após o fim da imagem original. -->
-<svg id="continuacaoRio" class="continuacao-rio" aria-hidden="true" preserveAspectRatio="none"><path id="continuacaoRioLeito"></path></svg>
 <!-- RIO COM MEANDROS -->
  
 <!-- 1975 -->
@@ -4386,63 +4474,23 @@ voltarTopo.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'
 atualizarVoltarTopo();
  
 
-/* ==========================================================
-   LEITO DO RIO, CONTINUANDO O DESENHO ORIGINAL
-   ========================================================== */
-(function () {
+
+/* A ilustração atualizada determina o percurso completo, sem criar outro rio. */
+(function ajustarMarcosPelaImagem() {
   const percurso = document.getElementById('tempoPercurso');
   const imagem = document.getElementById('imagemRioOriginal');
-  const svg = document.getElementById('continuacaoRio');
-  const leito = document.getElementById('continuacaoRioLeito');
-  if (!percurso || !imagem || !svg || !leito) return;
-
-  function atualizarContinuacao() {
-    // Se a aba estiver oculta, o ResizeObserver recalcula ao abri-la.
-    const largura = percurso.clientWidth;
-    const altura = percurso.scrollHeight;
-    const larguraImagem = imagem.getBoundingClientRect().width;
+  if (!percurso || !imagem) return;
+  function ajustar() {
+    if (!imagem.naturalWidth || !imagem.naturalHeight) return;
     const alturaImagem = imagem.getBoundingClientRect().height;
-    if (!largura || !altura || !larguraImagem || !alturaImagem) return;
-
-    // Sobreposição entre os dois desenhos evita uma emenda visível.
-    const sobreposicao = Math.min(35, alturaImagem * 0.024);
-    const inicio = Math.max(0, imagem.offsetTop + alturaImagem - sobreposicao);
-    const fim = Math.max(inicio + 1, altura - 24);
-    const trecho = fim - inicio;
-    svg.style.top = inicio + 'px';
-    svg.style.height = trecho + 'px';
-    svg.setAttribute('viewBox', `0 0 ${largura} ${trecho}`);
-
-    // Traçado concentrado à esquerda para não cruzar os textos.
-    // Ajustável ao formato do PNG sem esticar nem repetir a ilustração.
-    const base = larguraImagem * 0.20;
-    const desloc = Math.min(larguraImagem * 0.20, largura * 0.095);
-    const pontos = [
-      [base, -12],
-      [base + desloc * .45, trecho * .17],
-      [base - desloc * .48, trecho * .35],
-      [base + desloc * .65, trecho * .54],
-      [base - desloc * .18, trecho * .75],
-      [base + desloc * .30, trecho + 24]
-    ];
-    let d = `M ${pontos[0][0]} ${pontos[0][1]}`;
-    for (let i = 1; i < pontos.length; i++) {
-      const anterior = pontos[i - 1];
-      const atual = pontos[i];
-      const delta = atual[1] - anterior[1];
-      d += ` C ${anterior[0]} ${anterior[1] + delta * .44}, ${atual[0]} ${atual[1] - delta * .44}, ${atual[0]} ${atual[1]}`;
-    }
-    leito.setAttribute('d', d);
+    const n = percurso.querySelectorAll('.tempo-evento').length || 13;
+    if (alturaImagem < 1) return;
+    percurso.style.setProperty('--altura-marco', Math.max(145, alturaImagem / n) + 'px');
   }
-
-  imagem.addEventListener('load', atualizarContinuacao);
-  window.addEventListener('resize', atualizarContinuacao, {passive:true});
-  if ('ResizeObserver' in window) {
-    const observador = new ResizeObserver(atualizarContinuacao);
-    observador.observe(percurso);
-    observador.observe(imagem);
-  }
-  atualizarContinuacao();
+  imagem.addEventListener('load', ajustar);
+  window.addEventListener('resize', ajustar, {passive:true});
+  if ('ResizeObserver' in window) new ResizeObserver(ajustar).observe(percurso);
+  ajustar();
 })();
 
 </script>
