@@ -4318,11 +4318,11 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
 .margem-foto-esquerda figcaption, .caatingayro-figura figcaption {color:#454545 !important;}
 
-/* Mantém os barquinhos brancos visíveis sobre uma faixa escura de ilustração. */
+/* A imagem PNG possui transparência: os barquinhos não recebem fundo próprio. */
 
 .margem-separador, .barquinhos-final, .abdias-separador,
 
-.caatingayro-separador {background-color:#101010;}
+.caatingayro-separador {background-color:transparent;}
 
 /* Linha do tempo em papel off-white, sem blocos pretos. */
 
@@ -4342,63 +4342,129 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
 .tempo-fontes a:hover {color:#285a8c;}
 
-/* Rodapé legível com a arte de fundo preservada suavemente. */
+/* Rodapé: visual original escuro, imagem e composição intactas. */
 
-.rodape {background:#F7F5EF; color:#000;}
+.rodape {background:#000; color:#fff;}
 
-.rodape-fundo {opacity:.15;}
+.rodape-fundo {opacity:1;}
 
-.rodape-identidade, .rodape-creditos, .credito-label, .credito-nome, .credito-perfis {color:#000;}
+.rodape-identidade, .rodape-creditos, .credito-label, .credito-nome, .credito-perfis {color:#fff;}
 
-.rodape-creditos a {color:#000;}
+.rodape-creditos a {color:#fff;}
 
-.rodape-creditos a:hover {color:#285a8c;}
+.rodape-creditos a:hover {color:#a6b7ef;}
 
 /* Controles fixos sobre fundo claro */
 
 .controle-som, #voltarTopo {color:#000 !important; background:rgba(247,245,239,.94) !important; border:1px solid #9b9b9b;}
 
-/* Créditos ao final da reportagem de abertura */
+ 
 
-.creditos-abertura {
+ 
 
-  width:calc(100% - 48px);
+ 
 
-  max-width:850px;
+/* AJUSTES SOLICITADOS — 30/11/2026 */
 
-  margin: 50px auto 70px;
+/* A imagem de barquinhos é transparente; não desenhar faixa preta atrás. */
 
-  padding:30px clamp(20px,3vw,42px);
+.margem-separador, .barquinhos-final,
 
-  background:#efede6;
+.abdias-separador, .caatingayro-separador {
 
-  border-top:2px solid #285a8c;
-
-  color:#000;
+  background-color: transparent !important;
 
 }
 
-.creditos-abertura p {font-size:15px;line-height:1.6;margin:0 0 9px;}
+/* Reposição fiel do rodapé original, sem alterar os créditos já atualizados. */
 
-.creditos-abertura .creditos-abertura-nota {
+footer.rodape {
 
-  border-top:1px solid #bbb;
+  background: #000 !important;
 
-  padding-top:16px;
+  color: #fff !important;
 
-  margin-top:17px;
+}
 
-  font-size:14px;
+footer.rodape .rodape-fundo {opacity: 1 !important;}
 
-  line-height:1.65;
+footer.rodape .rodape-identidade,
+
+footer.rodape .rodape-creditos,
+
+footer.rodape .credito-label,
+
+footer.rodape .credito-nome,
+
+footer.rodape .credito-perfis,
+
+footer.rodape .rodape-titulo,
+
+footer.rodape .rodape-subtitulo,
+
+footer.rodape span,
+
+footer.rodape p,
+
+footer.rodape a {
+
+  color: #fff !important;
+
+}
+
+footer.rodape .rodape-titulo {
+
+  font-family: "Cubao", Impact, sans-serif !important;
+
+}
+
+footer.rodape .rodape-subtitulo,
+
+footer.rodape .credito-nome {
+
+  font-family: "Morisawa", Georgia, serif !important;
+
+}
+
+footer.rodape .rodape-creditos a:hover {color:#a6b7ef !important;}
+
+@media(max-width:700px) {
+
+  footer.rodape {height:530px; min-height:530px;}
+
+}
+
+ 
+
+ 
+
+/* Rodapé original com nota institucional; sem caixa duplicada na abertura. */
+
+footer.rodape {height:auto !important; min-height:380px; overflow:hidden;}
+
+footer.rodape .rodape-conteudo {height:auto; min-height:380px;}
+
+footer.rodape .rodape-nota-institucional {
+
+  position:relative; z-index:2;
+
+  max-width:980px; margin:0 auto;
+
+  padding:0 26px 32px;
+
+  font: 400 13px/1.55 Arial,sans-serif;
+
+  text-align:center; color:#fff !important;
 
 }
 
 @media(max-width:700px) {
 
-  .creditos-abertura {width:calc(100% - 36px); padding:22px;}
+  footer.rodape {height:auto !important; min-height:530px;}
 
-  .rodape {height:auto; min-height:530px;}
+  footer.rodape .rodape-conteudo {min-height:530px;}
+
+  footer.rodape .rodape-nota-institucional {font-size:12px;padding:4px 22px 28px;}
 
 }
 
@@ -4663,24 +4729,6 @@ nav button:hover, nav button.ativo { color: #285a8c; }
  
 
   </div>
-
- 
-
-  
-
-  <!-- Créditos institucionais da reportagem de abertura -->
-
-  <aside class="creditos-abertura" aria-label="Créditos institucionais">
-
-    <p><strong>Autora:</strong> Cibelle Vieira</p>
-
-    <p><strong>Orientação:</strong> Profa. Raiane Sousa</p>
-
-    <p><strong>Desenvolvimento do site e ilustração:</strong> Jenifer Silva</p>
-
-    <p class="creditos-abertura-nota">Esta reportagem é um produto laboratorial desenvolvido como Trabalho de Conclusão de Curso (TCC) da graduação em Jornalismo em Multimeios da Universidade do Estado da Bahia (UNEB), Departamento de Ciências Humanas, Campus III, no semestre letivo 2026.2.</p>
-
-  </aside>
 
  
 
@@ -6648,6 +6696,8 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
  
 
+  <p class="rodape-nota-institucional">Esta reportagem é um produto laboratorial desenvolvido como Trabalho de Conclusão de Curso (TCC) da graduação em Jornalismo em Multimeios da Universidade do Estado da Bahia (UNEB), Departamento de Ciências Humanas, Campus III, no semestre letivo 2026.2.</p>
+
 </footer>
 
  
@@ -6788,7 +6838,7 @@ let usuarioDesativouSom = false;
 
  
 
-audio.volume = 0.85;
+audio.volume = 1.0;
 
  
 
