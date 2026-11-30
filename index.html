@@ -12,7 +12,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#F7F5EF">
 
  
 
@@ -90,9 +90,9 @@
 
 :root {
 
-  --preto: #050505;
+  --preto: #F7F5EF;
 
-  --branco: #f5f5f5;
+  --branco: #000000;
 
   --azul: #a6b7ef;
 
@@ -4186,6 +4186,224 @@ nav button.ativo::after {
 
  
 
+ 
+
+/* ==================================================
+
+   PADRÃO EDITORIAL 2026.2 — ARIAL / FUNDO OFF-WHITE
+
+================================================== */
+
+:root {
+
+  --preto: #F7F5EF;
+
+  --branco: #000000;
+
+  --azul: #285a8c;
+
+  --azul-suave: #285a8c;
+
+  --azul-escuro: #183a59;
+
+  --azul-rio: #405785;
+
+}
+
+html, body, .site, main, .pagina, .continuacao-capa, .reportagem,
+
+#linha-do-tempo, .tempo-abertura, .tempo-percurso, .respiro-rodape {
+
+  background-color: #F7F5EF;
+
+  color: #000000;
+
+}
+
+/* Inclui títulos, subtítulos, legendas, botões e depoimentos de todas as páginas. */
+
+body, body * {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+}
+
+body p, body h1, body h2, body h3, body h4,
+
+body blockquote, body figcaption, body span, body strong, body small {
+
+  color: inherit;
+
+}
+
+/* Primeira letra destacada, na mesma família tipográfica. */
+
+.primeiro-paragrafo::first-letter,
+
+.biruta-artigo p:first-of-type::first-letter,
+
+.abdias-artigo p:first-of-type::first-letter,
+
+.caatingayro-artigo p:first-of-type::first-letter {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  color: #285a8c !important;
+
+  font-weight: 700;
+
+}
+
+/* Cabeçalho editorial claro */
+
+header { background: rgba(247,245,239,.97); border-bottom: 1px solid rgba(0,0,0,.12); }
+
+nav button, .menu-mobile { color: #000; }
+
+nav button:hover, nav button.ativo { color: #285a8c; }
+
+/* A capa é ilustrada: deixa texto legível sem alterar o arquivo de imagem. */
+
+.capa { background: #F7F5EF; }
+
+.capa::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 0;
+
+  background: rgba(247,245,239,.58);
+
+  pointer-events: none;
+
+}
+
+.capa-conteudo { position: relative; z-index: 2; color: #000; }
+
+.capa-descer { z-index: 3; color:#000; background:rgba(247,245,239,.88); border-color:#444; }
+
+.capa-descer:hover {background:#e7e5df;}
+
+.capa-titulo, .capa-subtitulo, .capa-autoria { color:#000; }
+
+/* Reportagens com mesmo corpo e entrelinhas em qualquer página */
+
+.corpo-reportagem p, .texto-margem p, .texto-margem p.margem-final,
+
+.biruta-artigo p, .abdias-artigo p, .caatingayro-artigo p, .texto p {
+
+  font-size: clamp(17px, 1.55vw, 20px) !important;
+
+  letter-spacing: normal !important;
+
+  line-height: 1.62 !important;
+
+  color: #000 !important;
+
+}
+
+.corpo-reportagem .paragrafo-final {
+
+  font-size: clamp(20px,2vw,27px) !important;
+
+}
+
+.margem-citacao, .caatingayro-artigo blockquote.margem-citacao {color:#000; border-left-color:#285a8c;}
+
+.margem-citacao small, figcaption, .margem-foto-direita figcaption,
+
+.margem-foto-esquerda figcaption, .caatingayro-figura figcaption {color:#454545 !important;}
+
+/* Mantém os barquinhos brancos visíveis sobre uma faixa escura de ilustração. */
+
+.margem-separador, .barquinhos-final, .abdias-separador,
+
+.caatingayro-separador {background-color:#101010;}
+
+/* Linha do tempo em papel off-white, sem blocos pretos. */
+
+.tempo-cartao {background:#F7F5EF !important; border:1px solid #d2d3d1; box-shadow:0 10px 26px rgba(0,0,0,.06); color:#000;}
+
+.tempo-cartao:hover {box-shadow:0 12px 30px rgba(0,0,0,.11);}
+
+.tempo-evento-titulo, .tempo-evento-resumo, .tempo-detalhe p,
+
+.tempo-subtitulo, .tempo-titulo {color:#000 !important;}
+
+.tempo-ano, .tempo-categoria, .tempo-instrucao, .tempo-botao {color:#285a8c !important;}
+
+.tempo-detalhe {border-top-color:#bbb;}
+
+.tempo-fontes p, .tempo-fontes a {color:#202020;}
+
+.tempo-fontes a:hover {color:#285a8c;}
+
+/* Rodapé legível com a arte de fundo preservada suavemente. */
+
+.rodape {background:#F7F5EF; color:#000;}
+
+.rodape-fundo {opacity:.15;}
+
+.rodape-identidade, .rodape-creditos, .credito-label, .credito-nome, .credito-perfis {color:#000;}
+
+.rodape-creditos a {color:#000;}
+
+.rodape-creditos a:hover {color:#285a8c;}
+
+/* Controles fixos sobre fundo claro */
+
+.controle-som, #voltarTopo {color:#000 !important; background:rgba(247,245,239,.94) !important; border:1px solid #9b9b9b;}
+
+/* Créditos ao final da reportagem de abertura */
+
+.creditos-abertura {
+
+  width:calc(100% - 48px);
+
+  max-width:850px;
+
+  margin: 50px auto 70px;
+
+  padding:30px clamp(20px,3vw,42px);
+
+  background:#efede6;
+
+  border-top:2px solid #285a8c;
+
+  color:#000;
+
+}
+
+.creditos-abertura p {font-size:15px;line-height:1.6;margin:0 0 9px;}
+
+.creditos-abertura .creditos-abertura-nota {
+
+  border-top:1px solid #bbb;
+
+  padding-top:16px;
+
+  margin-top:17px;
+
+  font-size:14px;
+
+  line-height:1.65;
+
+}
+
+@media(max-width:700px) {
+
+  .creditos-abertura {width:calc(100% - 36px); padding:22px;}
+
+  .rodape {height:auto; min-height:530px;}
+
+}
+
+ 
+
 </style>
 
  
@@ -4432,7 +4650,7 @@ nav button.ativo::after {
 
  
 
-        <p class="paragrafo-final revelar">Esta é uma tentativa de acompanhar a correnteza dessas narrativas: reconhecer suas origens, encontrar seus percursos e escutar as vozes que seguem movimentando a arte e a identidade no Vale do São Francisco.</p>
+        <p class="paragrafo-final revelar">Essa investigação acompanha as narrativas de coletivos culturais que nasceram às margens do Rio São Francisco, nas cidades de Petrolina-PE e Juazeiro-BA, reconhecendo suas origens, seus percursos e suas vozes.</p>
 
  
 
@@ -4445,6 +4663,24 @@ nav button.ativo::after {
  
 
   </div>
+
+ 
+
+  
+
+  <!-- Créditos institucionais da reportagem de abertura -->
+
+  <aside class="creditos-abertura" aria-label="Créditos institucionais">
+
+    <p><strong>Autora:</strong> Cibelle Vieira</p>
+
+    <p><strong>Orientação:</strong> Profa. Raiane Sousa</p>
+
+    <p><strong>Desenvolvimento do site e ilustração:</strong> Jenifer Silva</p>
+
+    <p class="creditos-abertura-nota">Esta reportagem é um produto laboratorial desenvolvido como Trabalho de Conclusão de Curso (TCC) da graduação em Jornalismo em Multimeios da Universidade do Estado da Bahia (UNEB), Departamento de Ciências Humanas, Campus III, no semestre letivo 2026.2.</p>
+
+  </aside>
 
  
 
@@ -6296,7 +6532,7 @@ nav button.ativo::after {
 
         <span class="credito-label">
 
-          REPORTAGEM
+          AUTORA
 
         </span>
 
@@ -6342,7 +6578,7 @@ nav button.ativo::after {
 
         <span class="credito-nome">
 
-          Raiane Sousa
+          Profa. Raiane Sousa
 
         </span>
 
@@ -6358,9 +6594,9 @@ nav button.ativo::after {
 
         <span class="credito-label">
 
-          DESIGN E<br>
+          DESENVOLVIMENTO DO SITE<br>
 
-          DESENVOLVIMENTO DO SITE
+          E ILUSTRAÇÃO
 
         </span>
 
@@ -6552,7 +6788,7 @@ let usuarioDesativouSom = false;
 
  
 
-audio.volume = 0.45;
+audio.volume = 0.85;
 
  
 
