@@ -1,3 +1,5 @@
+ 
+
 <!DOCTYPE html>
 
 <html lang="pt-BR">
@@ -7278,6 +7280,220 @@ body.detalhe-marco-aberto {overflow:hidden;}
 }
 
 
+
+/* ============================================================
+
+   ILHA DO FOGO — EXIBIÇÃO CONSISTENTE SOBRE A ABERTURA
+
+   Ilustração PNG original, preta, atrás do texto e com 38% de opacidade.
+
+   Não altera a capa nem as outras páginas.
+
+   ============================================================ */
+
+#inicio .continuacao-capa {
+
+  position: relative !important;
+
+  display: flow-root !important;
+
+  isolation: isolate !important;
+
+  overflow: visible !important;
+
+  background: #F7F5EF !important;
+
+}
+
+#inicio .continuacao-capa > .ilha-sobreposta {
+
+  position: absolute !important;
+
+  display: block !important;
+
+  left: 0 !important;
+
+  right: 0 !important;
+
+  top: 0 !important;
+
+  bottom: auto !important;
+
+  z-index: 1 !important;
+
+  width: 100% !important;
+
+  height: clamp(280px, 34vw, 480px) !important;
+
+  max-height: none !important;
+
+  padding: 0 !important;
+
+  margin: 0 !important;
+
+  opacity: 1 !important;
+
+  visibility: visible !important;
+
+  overflow: visible !important;
+
+  pointer-events: none !important;
+
+}
+
+#inicio .continuacao-capa > .ilha-sobreposta > img {
+
+  display: block !important;
+
+  position: relative !important;
+
+  width: min(100%, 1100px) !important;
+
+  height: 100% !important;
+
+  max-width: none !important;
+
+  object-fit: contain !important;
+
+  object-position: center top !important;
+
+  margin: 0 auto !important;
+
+  padding: 0 !important;
+
+  opacity: .38 !important;
+
+  filter: brightness(0) !important;
+
+  visibility: visible !important;
+
+  transform: none !important;
+
+}
+
+#inicio .continuacao-capa > .reportagem,
+
+#inicio .continuacao-capa > .reportagem .corpo-reportagem {
+
+  position: relative !important;
+
+  z-index: 2 !important;
+
+  background: transparent !important;
+
+}
+
+#inicio .continuacao-capa > .reportagem {
+
+  padding-top: clamp(24px, 4vw, 60px) !important;
+
+}
+
+@media(max-width:700px){
+
+  #inicio .continuacao-capa > .ilha-sobreposta {height:clamp(220px,55vw,360px)!important;}
+
+  #inicio .continuacao-capa > .reportagem {padding-top:28px!important;}
+
+}
+
+/* EU, ARTISTA E JORNALISTA — galeria de cinco fotos, sem recortes */
+
+#eu-artista-e-jornalista .eu-artista-galeria {
+
+  margin: 26px auto 84px;
+
+  width: min(1100px, calc(100% - 40px));
+
+  font-family: Arial, sans-serif;
+
+}
+
+#eu-artista-e-jornalista .eu-artista-galeria h2 {
+
+  text-align: center;
+
+  font: 700 clamp(20px, 2.8vw, 30px)/1.25 Arial, sans-serif !important;
+
+  margin: 0 0 30px;
+
+  color: #000;
+
+}
+
+#eu-artista-e-jornalista .eu-artista-galeria-grade {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 22px;
+
+  justify-content: center;
+
+}
+
+#eu-artista-e-jornalista .eu-artista-galeria-item {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 0;
+
+  min-height: 260px;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: transparent;
+
+}
+
+#eu-artista-e-jornalista .eu-artista-galeria-item img {
+
+  display: block;
+
+  width: 100%;
+
+  height: auto;
+
+  max-height: 650px;
+
+  object-fit: contain;
+
+  object-position: center;
+
+  border-radius: 3px;
+
+}
+
+#eu-artista-e-jornalista .eu-artista-galeria-item:last-child:nth-child(odd) {
+
+  grid-column: 1 / -1;
+
+  width: min(100%, 530px);
+
+  justify-self: center;
+
+}
+
+#eu-artista-e-jornalista .eu-artista-galeria-item.imagem-indisponivel {display:none;}
+
+@media(max-width:700px){
+
+  #eu-artista-e-jornalista .eu-artista-galeria-grade {grid-template-columns: 1fr;gap:18px;}
+
+  #eu-artista-e-jornalista .eu-artista-galeria-item:last-child:nth-child(odd) {grid-column:auto;width:100%;}
+
+  #eu-artista-e-jornalista .eu-artista-galeria-item {min-height:0;}
+
+}
+
+
 </style>
 
  
@@ -9568,6 +9784,49 @@ body.detalhe-marco-aberto {overflow:hidden;}
     </article>
 
   </div>
+
+
+  <!-- Registros fotográficos da autora: arquivos na pasta imagens -->
+
+  <section class="eu-artista-galeria" aria-label="Galeria de fotografias: Eu, artista e jornalista">
+
+    <h2>REGISTROS DE UMA TRAJETÓRIA</h2>
+
+    <div class="eu-artista-galeria-grade">
+
+      <figure class="eu-artista-galeria-item">
+
+        <img src="./imagens/foto 1 - texto 4.jpg" alt="Registro fotográfico 1 da trajetória artística e jornalística" loading="lazy" data-fallback="./imagens/foto 1 - texto 4.jpeg" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback;}else{this.closest('figure').classList.add('imagem-indisponivel');}">
+
+      </figure>
+
+      <figure class="eu-artista-galeria-item">
+
+        <img src="./imagens/foto2 - texto 4.jpg" alt="Registro fotográfico 2 da trajetória artística e jornalística" loading="lazy" data-fallback="./imagens/foto2 - texto 4.jpeg" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback;}else{this.closest('figure').classList.add('imagem-indisponivel');}">
+
+      </figure>
+
+      <figure class="eu-artista-galeria-item">
+
+        <img src="./imagens/foto3 texto 4.jpg" alt="Registro fotográfico 3 da trajetória artística e jornalística" loading="lazy" data-fallback="./imagens/foto3 texto 4.jpeg" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback;}else{this.closest('figure').classList.add('imagem-indisponivel');}">
+
+      </figure>
+
+      <figure class="eu-artista-galeria-item">
+
+        <img src="./imagens/foto4 texto 4.jpg" alt="Registro fotográfico 4 da trajetória artística e jornalística" loading="lazy" data-fallback="./imagens/foto4 texto 4.jpeg" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback;}else{this.closest('figure').classList.add('imagem-indisponivel');}">
+
+      </figure>
+
+      <figure class="eu-artista-galeria-item">
+
+        <img src="./imagens/foto5 texto 4.jpg" alt="Registro fotográfico 5 da trajetória artística e jornalística" loading="lazy" data-fallback="./imagens/foto5 texto 4.jpeg" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback;}else{this.closest('figure').classList.add('imagem-indisponivel');}">
+
+      </figure>
+
+    </div>
+
+  </section>
 
   <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
