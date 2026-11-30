@@ -4186,7 +4186,6 @@ nav button.ativo::after {
 
  
 
- 
 
 /* ==================================================
 
@@ -4358,11 +4357,8 @@ nav button:hover, nav button.ativo { color: #285a8c; }
 
 .controle-som, #voltarTopo {color:#000 !important; background:rgba(247,245,239,.94) !important; border:1px solid #9b9b9b;}
 
- 
 
- 
 
- 
 
 /* AJUSTES SOLICITADOS — 30/11/2026 */
 
@@ -4434,9 +4430,7 @@ footer.rodape .rodape-creditos a:hover {color:#a6b7ef !important;}
 
 }
 
- 
 
- 
 
 /* Rodapé original com nota institucional; sem caixa duplicada na abertura. */
 
@@ -4468,7 +4462,7 @@ footer.rodape .rodape-nota-institucional {
 
 }
 
- 
+
 
 /* RODAPÉ FINAL: fundo off-white do site, ilustração azul preservada, textos pretos. */
 
@@ -4527,6 +4521,201 @@ footer.rodape .rodape-barquinho img {
   filter: brightness(0);
 
 }
+
+
+
+/* PADRONIZAÇÃO EDITORIAL — títulos menores, caixa alta e negrito */
+
+/* Os textos das matérias e a identidade geral permanecem preservados. */
+
+:is(.margem-titulo,.pagina-titulo,.tempo-titulo,
+
+    .biruta-cabecalho h1,.abdias-cabecalho h1,.caatingayro-cabecalho h1) {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(28px, 3.6vw, 49px) !important;
+
+  line-height: 1.12 !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase !important;
+
+  letter-spacing: -0.025em !important;
+
+  overflow-wrap: break-word;
+
+}
+
+:is(.margem-subtitulo,.pagina-descricao,
+
+    .biruta-cabecalho h2,.abdias-cabecalho h2,.caatingayro-cabecalho h2,
+
+    .tempo-subtitulo) {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(18px, 2.1vw, 27px) !important;
+
+  line-height: 1.35 !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase !important;
+
+  letter-spacing: normal !important;
+
+}
+
+:is(.margem-intertitulo,.tempo-evento-titulo,.video-reportagem-titulo,
+
+    .biruta-galeria h3,.abdias-galeria h3,.caatingayro-galeria h3,
+
+    .biruta-video h3,.pagina-abertura h2) {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(19px, 2.1vw, 28px) !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase !important;
+
+  line-height: 1.22 !important;
+
+  letter-spacing: normal !important;
+
+}
+
+/* Título de abertura permanece distribuído em duas linhas. */
+
+.capa-titulo {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: clamp(42px, 7vw, 100px) !important;
+
+  text-transform: uppercase !important;
+
+}
+
+.capa-subtitulo {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-weight: 700 !important;
+
+  font-size: clamp(20px, 2.6vw, 34px) !important;
+
+  text-transform: uppercase !important;
+
+}
+
+/* Rodapé: crédito e nomes com UMA tipografia, hierarquia e alinhamento. */
+
+footer.rodape .rodape-creditos {
+
+  gap: 16px !important;
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+}
+
+footer.rodape .credito-label {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(13px, 1.05vw, 16px) !important;
+
+  line-height: 1.3 !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase !important;
+
+  letter-spacing: 0.025em !important;
+
+}
+
+footer.rodape .credito-nome,
+
+footer.rodape .credito-nome a {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(15px, 1.25vw, 18px) !important;
+
+  font-weight: 400 !important;
+
+  line-height: 1.35 !important;
+
+  letter-spacing: normal !important;
+
+}
+
+footer.rodape .credito-perfis,
+
+footer.rodape .credito-perfis a,
+
+footer.rodape .credito-perfis span {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: 12px !important;
+
+  font-weight: 400 !important;
+
+  letter-spacing: normal !important;
+
+}
+
+footer.rodape .rodape-titulo {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(28px, 3.2vw, 48px) !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase !important;
+
+  line-height: 1.1 !important;
+
+  white-space: normal !important;
+
+}
+
+footer.rodape .rodape-subtitulo {
+
+  font-family: Arial, Helvetica, sans-serif !important;
+
+  font-size: clamp(17px, 1.8vw, 25px) !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase !important;
+
+}
+
+@media(max-width:700px) {
+
+  :is(.margem-titulo,.pagina-titulo,.tempo-titulo,
+
+      .biruta-cabecalho h1,.abdias-cabecalho h1,.caatingayro-cabecalho h1) {
+
+    font-size: clamp(27px, 6.3vw, 39px) !important;
+
+  }
+
+  footer.rodape .credito-label {font-size: 13px !important;}
+
+  footer.rodape .credito-nome {font-size: 16px !important;}
+
+}
+
 
 </style>
 
@@ -4788,7 +4977,6 @@ footer.rodape .rodape-barquinho img {
 
   </div>
 
- 
 
   <div class="barquinhos-final" role="img" aria-label="Faixa de barquinhos"></div>
 
